@@ -5,7 +5,7 @@
     - [Gerenciar fluxo de programa (25–30%)](#gerenciar-fluxo-de-programa-25–30%)
     - [Implementar acesso aos dados (25–30%)](#implementar-acesso-aos-dados-25–30%)
     - [Depurar aplicativos e implementar segurança (25–30%)](#depurar-aplicativos-e-implementar-segurança-25–30%)
-- [VCE FILE](#vce-file)
+- [VCE/FILE](#vce-file)
 - [.NET Framework](#net-framework)
 - [Visual Studio IDE](#visual-studio-ide)
     - [Integrated Development Environment (IDE) Available Editions:](#integrated-development-environment-ide-available-editions:)
