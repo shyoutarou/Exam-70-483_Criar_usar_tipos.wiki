@@ -2,11 +2,10 @@ GitHub Pages:
 
 1. [Criar_usar_tipos](https://shyoutarou.github.io/Exam-70-483_Criar_usar_tipos/)
 
-
-## Criar e implementar uma hierarquia de classe 
+##  21. <a name='Criareimplementarumahierarquiadeclasse'></a>Criar e implementar uma hierarquia de classe 
 - **Projetar e implementar uma interface; herdar de uma classe base; criar e implementar classes com base nas interfaces IComparable, IEnumerable, IDisposable e IUnknown**
 
-### HERANÇA   
+###  21.1. <a name='HERANA'></a>HERANÇA   
 
 Herança, juntamente com o encapsulamento e polimorfismo, é uma das três características primárias (ou pilares) da programação orientada a objeto. A herança permite que você crie novas classes que podem ser reutilizadas e/ou estendidas. Podemos ver exemplos de herança nas classes do próprio .Net Framework, Por exemplo a classe CollectionBase, que contém propriedades e métodos utilizados pela maioria das classes de Collection (coleções). Ela contém propriedades como Capacity e Count e métodos como Clear() e RemoveAt().
 
@@ -159,7 +158,7 @@ public Child(string firstName, string lastName, string nomepai)
 }
 ```
 
-### Princípio da substituição de Liskov
+###  21.2. <a name='PrincpiodasubstituiodeLiskov'></a>Princípio da substituição de Liskov
 
 A herança é uma técnica poderosa, mas deve ser usada com cautela. Como já mencionado, a herança deve ser usada apenas quando você está lidando com um relacionamento “é uma espécie de”. O princípio de substituição de Liskov afirma que uma subclasse deve ser utilizável em cada local em que você pode usar uma das classes base. Eles não devem mudar repentinamente o comportamento do qual os usuários dependeriam. É fácil violar esse princípio. Considere o código abaixo.
 
@@ -226,7 +225,7 @@ squa_squa.Height = 5;
 Console.WriteLine("squa_squa Area:" + squa_squa.Area); // squa_squa Area:25
 ```
 
-### INTERFACES
+###  21.3. <a name='INTERFACES'></a>INTERFACES
 
 Uma interface contém definições para um grupo de funcionalidades relacionadas que uma classe ou uma estrutura deve fornecer. A Interfacefornece o mais alto nível de abstração, é como se fosse a versão de software de um contrato, um padrão, que exige que uma classe implemente funcionalidades específicas, mas não diz à classe como fazê-lo, seus membros não têm detalhes de implementação. Quando uma classe implementa uma interface ela:
 - Concorda com os termos do contrato
@@ -362,7 +361,7 @@ Console.WriteLine("English Marks = {0} Math Marks = {1}",english, math);
 - Nenhum especificador de acesso usado para implementar interfaces explícitas.
 - (IEnglish) std) .Marks; usado para acessar a propriedade "Marks" da interface "IEnglish".
 
-### Delegando Interfaces
+###  21.4. <a name='DelegandoInterfaces'></a>Delegando Interfaces
 
 Tendo duas classes Student e TeachingAssistant que implementam a interface IStudent, portanto, elas incluem código para fornecer os recursos da interface.Você pode evitar duplicar esse código delegando o trabalho de implementar a interface para um objeto Student dentro da classe TeachingAssistant. Sempre que o objeto TeachingAssistant precisar executar alguma tarefa especificada pela interface IStudent, ele faz com que o objeto Student faça o trabalho.
 
@@ -413,11 +412,11 @@ public class TeachingAssistant2 : IStudent
 
 Isso pode parecer um trabalho extra, mas permite manter todo o código para implementar a interface na classe Student. Agora, se você precisar alterar o código, poderá fazê-lo nesse local.
 
-### IMPLEMENTAR INTERFACES COMUNS
+###  21.5. <a name='IMPLEMENTARINTERFACESCOMUNS'></a>IMPLEMENTAR INTERFACES COMUNS
 
 O .NET Framework inclui muitas interfaces que ajudam as classes do Framework a realizar seus trabalhos. Por exemplo, se uma de suas classes implementar a interface IComparable, o método Array.Sort pode classificar uma matriz dessa classe. As seções a seguir explicam como você pode implementar algumas das interfaces mais úteis definidas pelo .NET Framework.
 
-### IComparable
+###  21.6. <a name='IComparable'></a>IComparable
 
 Se uma classe implementa IComparable, ele fornece um método CompareTo que permite que um programa compare duas instâncias da classe e determine qual pertence antes da outra na ordem classificada. Por exemplo, suponha que você queira criar uma classe Persone classificar os objetos Personpor suas idades. Nesse caso, você pode fazer com que a classe Personimplemente a interface IComparable e use Array.Sort para classificar uma matriz de objetos Person.
 
@@ -483,7 +482,7 @@ foreach (Person person in people_array)
 }
 ```
 
-### IComparer
+###  21.7. <a name='IComparer'></a>IComparer
 
 O programa de exemplo IComparable descrito na seção anterior usou uma classe Person que implementa IComparável, para que ele possa classificar uma variedade de objetos Person por suas idades, mas o método CompareTo pode classificar apenas um campo de cada vez, não sendo possível classificar a classe Person em propriedades diferentes, como o nome, por exemplo.
 
@@ -614,7 +613,7 @@ new Person { Name = "Hogi", Age = 12 }
 Array.Sort(people_list.ToArray(), per_comparer);
 ```
 
-### IEquatable
+###  21.8. <a name='IEquatable'></a>IEquatable
 
 IEquatable <T> é uma interface implementada por tipos cujos valores podem ser equacionados (por exemplo, as classes numéricas e de string). A interface IEquatable fornece esse recurso exigindo que uma classe forneça um método Equals. O código a seguir mostra a classe Person:
 
@@ -698,7 +697,7 @@ else People.Add(person2);
 
 O método Contains da lista usa o fato de que a classe Person implementa IEquatable para decidir se dois objetos são iguais. Se você comentar a parte: IEquatable da declaração da classe Person, a classe não implementa mais o IEquatable; portanto, a lista trata dois objetos diferentes como diferentes, mesmo que eles tenham os mesmos valores de primeiro e último nome. 
 
-### ICloneable
+###  21.9. <a name='ICloneable'></a>ICloneable
 
 Uma classe que implementa a interface ICloneable deve fornecer um método Clone que retorna uma cópia do objeto para o qual é chamado. Por exemplo, o código a seguir mostra uma classe Person simples e clonável:
 
@@ -749,7 +748,7 @@ public object DeepClone()
 }
 ```
 
-### IUnknown
+###  21.10. <a name='IUnknown'></a>IUnknown
 
 Antes da existência do .NET, a primeira geração da API do Windows era baseada em uma biblioteca de funções contidas em uma biblioteca de vínculo dinâmico(DLL). Gerações posteriores coletaram essas funções em uma interface Component Object Model(COM). O .NET Framework fornece classes que agrupa muitas dessas APIs em uma versão gerenciada para que você quase nunca toque diretamente em nenhum componente COM.
 
@@ -757,7 +756,7 @@ Normalmente, você apenas adiciona uma referência a um objeto COM e o compilado
 
 IUnknown é a interface base de todas as outras interfaces COM. Essa interface define três métodos: QueryInterface, AddRefe Release. QueryInterface permite que um usuário de interface solicite ao objeto um ponteiro para outra de suas interfaces. O AddRef e o Release implementam a contagem de referência na interface.
 
-### IDisposable (Mais informações em “Gerenciar o ciclo de vida do objeto” mais adiante neste documento)
+###  21.11. <a name='IDisposableMaisinformaesemGerenciarociclodevidadoobjetomaisadiantenestedocumento'></a>IDisposable (Mais informações em “Gerenciar o ciclo de vida do objeto” mais adiante neste documento)
 
 Outra interface útil no .NET Framework é IDisposable. Como o C# é uma linguagem gerenciada que usa um Garbage Collector para limpar a memória, essa interface é usada somente para facilitar o trabalho com recursos externos não gerenciados, como conexões com o banco de dados ou identificadores de arquivo. O único método que a interface IDisposable possui é Dispose(), conforme mostra a definição da interface IDisposable.
 
@@ -768,12 +767,12 @@ interface pública IDisposable
 }
 ```
 
-## Usando reflexão 
+##  22. <a name='Usandoreflexo'></a>Usando reflexão 
 - **Criar e aplicar atributos; ler atributos; gerar código em tempo de execução usando expressões CodeDom e lambda; usar tipos do namespace System.Reflection, incluindo Assembly, PropertyInfo, MethodInfo, Type**
 
 Um aplicativo .NET não contém apenas código e dados; Ele também contém metadados, que são informações sobre dados. No .NET, isso significa que um aplicativo contém o código que define o aplicativo e os dados que descrevem o código. Um atributo é um tipo de metadado que pode ser armazenado em um aplicativo .NET. Outros tipos de metadados contêm informações sobre os tipos, código, montagem e todos os outros elementos armazenados no seu aplicativo. Reflexão é o processo de recuperar esses metadados em tempo de execução. Os dados podem ser inspecionados e usados para tomar decisões. 
 
-### Criando e usando atributos
+###  22.1. <a name='Criandoeusandoatributos'></a>Criando e usando atributos
 
 O uso de atributos é uma maneira poderosa de adicionar metadados a um aplicativo. Os atributos podem ser adicionados a todos os tipos: montagens, tipos, métodos, parâmetros e propriedades. No tempo de execução, você pode consultar a existência de um atributo e suas configurações e, em seguida, executar as ações apropriadas.Os atributos são usados por vários motivos. Eles podem ser usados para descrever as informações do autor de um assembly ou para fornecer dicas específicas ao compilador sobre como otimizar seu código. Atributos personalizados podem armazenar todos os tipos de dados que você deseja.
 
@@ -945,7 +944,7 @@ Um atributo também possui um destino específico ao qual se aplica. Pode ser um
 
 Esses atributos são todos aplicados à montagem atual e descrevem alguns metadados sobre a montagem.
 
-### Atributos de leitura (Veja mais exemplos na seção Reflexion, mais abaixo)
+###  22.2. <a name='AtributosdeleituraVejamaisexemplosnaseoReflexionmaisabaixo'></a>Atributos de leitura (Veja mais exemplos na seção Reflexion, mais abaixo)
 
 A aplicação de um atributo não é útil se você não puder recuperá-lo. Felizmente, o .NET Framework oferece suporte para leitura de atributos por meio de um processo chamado reflexão. A classe System.Attribute, da qual todos os outros atributos herdam, define alguns métodos estáticos que podem ser usados para verificar se um atributo é aplicado e para obter a instância atual de um atributo para que você possa inspecioná-lo ainda mais.
 
@@ -991,7 +990,7 @@ foreach (MethodInfo method in methods)
 
 Os métodos GetAttribute e GetAttributes têm várias sobrecargas para que você possa inspecionar atributos de um assembly, método, módulo ou parâmetro.
 
-### Atributo personalizado (Custom)
+###  22.3. <a name='AtributopersonalizadoCustom'></a>Atributo personalizado (Custom)
 
 Os Attributes são um tipo de metadados para marcar o código C# (tipos, métodos, propriedades e assim por diante). Os Attributes podem ser usados com reflexão para consultar o código C# em tempo de execução, para geração de código ou no editor em tempo de compilação de várias maneiras (por exemplo, para ocultar/procurar controles de forma de janela na barra de ferramentas).
 
@@ -1121,7 +1120,7 @@ Observe que [MyCustom] = [MyCustomAttribute] porque o .NET Framework já sabe qu
 
 Usando o método Attribute.GetCustomAttribute(), o valor armazenado nas propriedades de um atributo pode ser recuperado. Para recuperar uma instância de atributo customizado de uma classe, precisamos especificar que tipo de atributo é e a que tipo de classe ele está associado, usando o operador typeof ou o método getType().
 
-### Atributos xUnit
+###  22.4. <a name='AtributosxUnit'></a>Atributos xUnit
 
 O xUnit (uma estrutura popular de teste de unidade) permite categorizar seus testes de unidade aplicando um atributo a eles.
 <p align="center">
@@ -1193,7 +1192,7 @@ packages\xunit.runner.console.2.4.1\tools\net46\xunit.console xUnitClassLibrary\
 
 O console runner tem várias opções de linha de comando, que incluem opções para paralelização, filtragem de teste e relatório de resultados. Para saber mais sobre as opções do corredor do console, execute o corredor do console sem opções de linha de comando. Agora que executamos seus primeiros testes de unidade, vamos apresentar mais uma maneira de escrever testes: usando teorias.
 
-### Escreva sua primeira teoria
+###  22.5. <a name='Escrevasuaprimeirateoria'></a>Escreva sua primeira teoria
 
 Você deve estar se perguntando por que seus primeiros testes de unidade usam um atributo chamado [Fact] em vez de um com um nome mais tradicional como Test. O xUnit.net inclui suporte para dois tipos principais de testes de unidade: fatos e teorias. Ao descrever a diferença entre fatos e teorias, gostamos de dizer:
 - Fatos são testes sempre verdadeiros. Eles testam condições invariantes.
@@ -1268,7 +1267,7 @@ public void FailingTest()
 
 O uso do atributo Trait funciona perfeitamente, exceto que você precisa digitar a Categoria e o Valor manualmente sempre. Esse é um trabalho repetitivo e propenso a erros que você deseja evitar o máximo possível. 
 
-### Expressões CodeDom 
+###  22.6. <a name='ExpressesCodeDom'></a>Expressões CodeDom 
 
 Além de inspecionar tipos em tempo de execução por meio de reflexão, o C# também oferece suporte para gerar código em tempo de execução. Uma maneira de fazer isso é através do CodeDOM. Você pode usar o CodeDOM para criar um gráfico de objeto que pode ser convertido em um arquivo de origem ou em um assembly binário que pode ser executado.
 
@@ -1366,13 +1365,13 @@ class Calculator
 
 Essa é uma classe simples chamada Calculator, que está no espaço de nome Reflexão, contém dois campos, duas propriedades e dois métodos. As seções a seguir demonstram quais classes no CodeDOM você deve usar para criar a classe dinamicamente. 
 
-### CodeCompileUnit 
+###  22.7. <a name='CodeCompileUnit'></a>CodeCompileUnit 
 
 A classe CodeCompileUnit é a classe de nível superior que é o contêiner para todos os outros objetos da classe que você deseja gerar. Pense nisso como a classe que representa o arquivo que contém seu código. O código a seguir é usado para criar uma instância da classe CodeCompileUnit: 
 
 CodeCompileUnit codeCompileUnit = new CodeCompileUnit();
 
-### CodeNamespace e CodeNamespaceImport 
+###  22.8. <a name='CodeNamespaceeCodeNamespaceImport'></a>CodeNamespace e CodeNamespaceImport 
 
 O próximo passo é adicionar o namespace. A classe CodeNamspace é usada para representar o namespace . O construtor usa o namespace  como parâmetro. 
 
@@ -1389,7 +1388,7 @@ codeNamespace.Imports.Add(new CodeNamespaceImport("System.IO"));
 codeNamespace.Imports.Add(new CodeNamespaceImport("System.Reflection"));
 ```
 
-### CodeTypeDeclaration
+###  22.9. <a name='CodeTypeDeclaration'></a>CodeTypeDeclaration
 
 O próximo passo é declarar a classe. Isso é feito usando a classe CodeTypeDeclaration.
 
@@ -1411,7 +1410,7 @@ class Calculator
 }
 ```
 
-### CodeMemberField
+###  22.10. <a name='CodeMemberField'></a>CodeMemberField
 
 O próximo passo é adicionar os campos à turma. Isso é feito usando a classe CodeMemberField. Você simplesmente cria uma instância da classe e define sua propriedade Name, define a propriedade Type e a adiciona à coleção Members do objeto CodeTypeDeclaration. O código a seguir cria dois campos, _x e _y, ambos declarados como um duplo:
 
@@ -1435,7 +1434,7 @@ private double _x;
 private double _y;
 ```
 
-### CodeMemberProperty
+###  22.11. <a name='CodeMemberProperty'></a>CodeMemberProperty
 
 O próximo passo é criar as propriedades para os campos xe y. Você usa uma classe CodeMemberProperty para criar uma propriedade e gerar os métodos get e set. O código a seguir cria as propriedades X e Y na classe Calculadora:
 
@@ -1478,7 +1477,7 @@ set { this._y = value; }
 }
 ```
 
-### CodeMemberMethod
+###  22.12. <a name='CodeMemberMethod'></a>CodeMemberMethod
 
 O próximo passo é criar o método Divide. Para criar métodos usando o CodeDOM, você precisa usar a classe CodeMemberMethod. O código a seguir cria uma instância da classe CodeMemberMethod, nomeia o método Divide, define o tipo de retorno como duplicado e define seus atributos como público e final. Se você deseja definir outros atributos, como estático, virtual ou novo, use o operador bit a bit para concatenar os atributos.
 
@@ -1517,7 +1516,7 @@ return this.X / this.Y;
 }
 ```
 
-### CodeParameterDeclarationExpression e CodeMethodInvokeExpression
+###  22.13. <a name='CodeParameterDeclarationExpressioneCodeMethodInvokeExpression'></a>CodeParameterDeclarationExpression e CodeMethodInvokeExpression
 
 O próximo passo é criar o método Exponent. Esse método pega um parâmetro chamado power e retorna this.Y aumentado para esse power.
 
@@ -1548,7 +1547,7 @@ public double Exponent(double power)
 
 ```
 
-### CodeDOMProvider
+###  22.14. <a name='CodeDOMProvider'></a>CodeDOMProvider
 
 O último passo é gerar o arquivo de classe. Você usa a classe CodeDOMProvider para criar o arquivo em C#, VB ou JScript. Essa classe possui um método chamado GenerateCodeFromCompileUnit que usa uma classe CodeCompileUnit, TextWriter e CodeGeneratorOptions como parâmetros. A classe CodeGeneratorOptions possui propriedades que permitem controlar a formatação do seu código gerado automaticamente. O exemplo a seguir informa ao compilador para usar o espaçamento de linha única entre as declarações do membro. Definir a propriedade BracingStyle como "C" coloca os colchetes, {}, em linhas separadas.
 
@@ -1564,11 +1563,11 @@ using (StreamWriter sourceWriter = new StreamWriter(@"c:\CodeDom\Calculator." + 
 }
 ```
 
-### EXPRESSÕES LAMBDA
+###  22.15. <a name='EXPRESSESLAMBDA'></a>EXPRESSÕES LAMBDA
 
 Funções Lambda foram introduzidas no C# 3.0. Você pode pensar em uma expressão lambda como um método compacto para criar um método anônimo. O método anônimo é essencialmente um método sem nome, pode escrever um método anônimo para não ter o trabalho de criar a assinatura em métodos pequenos e usados em escopo limitado. Além disso, você pode passar um método anônimo para outros métodos para alterar dinamicamente como esses métodos se comportam. Este conceito é extremamente importante para entender antes de abordar o conceito de LINQ. Expressões lambda são usadas em qualquer lugar no LINQ.
 
-### Delegates e Lambda
+###  22.16. <a name='DelegateseLambda'></a>Delegates e Lambda
 
 Antes de explorar as expressões lambda, comece com o básico. Um delegado é um tipo que faz referência a um método. Ao declarar um delegado, você especifica a assinatura do método que deseja referenciar. Por exemplo, crie uma nova classe chamada LambdaExpressione adicione o seguinte método que pega um parâmetro de string e o grava na janela do console:
 
@@ -1676,7 +1675,7 @@ public static void DoSomething(TextWriter tw) { }
 
 Como o método DoSomething pode funcionar com um TextWriter, certamente também pode funcionar com um StreamWriter. Por causa da contravariância, você pode chamar o delegado e passar uma instância do StreamWriter para o método DoSomething.
 
-### Métodos anônimos e Lambda
+###  22.17. <a name='MtodosannimoseLambda'></a>Métodos anônimos e Lambda
 
 Os métodos anônimos são semelhantes aos delegados, exceto que você não precisa criar o método. Você ainda cria o delegado, mas pode atribuir o método tudo dentro da mesma linha de código. Uma diferença entre um método anônimo e um delegado é que você pode fazer referência a variáveis locais que não são passadas como parâmetros. Por exemplo, o exemplo a seguir cria uma variável delegada chamada forward que não possui parâmetrose faz referência ao corpo de um método. O método pode ter quantas linhas você desejar. Em seguida, ele cria uma variável local e um método anônimo que usa a variável.
 
@@ -1731,7 +1730,7 @@ Console.WriteLine(addFunc(2, 3)); // 5
 
 O lambda é do tipo Func<int, int, int>, o que significa que ele recebe dois argumentos inteiros e retorna um int como resultado. A notação estranha => pode ser lida como "se torna" ou "para qual". O tipo addFunc pode ser lido como "x, y se torna x + y".
 
-### Instruções Lambdas (Statement Lambdas)
+###  22.18. <a name='InstruesLambdasStatementLambdas'></a>Instruções Lambdas (Statement Lambdas)
 
 Quando o método contém apenas uma única expressão, é chamado de expressão lambda. Quando você precisa de várias instruções no corpo do método, isso é chamado de Instruções lambdas. Instruções Lambdas estão entre colchetes {}. A seguir está uma expressão lambda para o método WriteToConsoleBackwardcom uma variável local:
 
@@ -1781,7 +1780,7 @@ var myLocalString = "Hello World";
 
 Como você pode ver, a sintaxe requer menos digitação à medida que você passa de delegar, para função anônima e para expressões lambda.
 
-### Árvores de expressão
+###  22.19. <a name='rvoresdeexpresso'></a>Árvores de expressão
 
 Ao usar lambdas, você encontrará árvores de expressão, que são representações de código em uma estrutura de dados semelhante a uma árvore. Assim como o CodeDom pode representar o código de maneira semelhante a uma árvore, as árvores de Expressão podem fazer o mesmo; eles também podem ser usados para gerar código.
 
@@ -1804,7 +1803,7 @@ A expressão é criada primeiro com uma chamada para Console.Write e Console.Wri
 
 As coisas começam a ficar mais complexas quando sua função lambda começa a se referir a variáveis declaradas fora da expressão lambda (ou a esta referência). Normalmente, quando o controle sai do escopo de uma variável, a variável não é mais válida. Mas e se um delegado se referir a uma variável local e depois retornar ao método de chamada? Agora, o delegado tem uma vida útil mais longa que a variável. Para corrigir isso, o compilador gera código que torna a vida útil da variável capturada pelo menos contanto que o delegado que vive mais tempo. Isso é chamado de encerramento (closure).
 
-### Reflection
+###  22.20. <a name='Reflection'></a>Reflection
 
 O namespace System.Reflection contém várias classes que permitem criar e usar dinamicamente tipos, métodos e propriedades de um aplicativo em execução. Em termos de processamento, a reflexão custa muita energia do processador porque, ao usar metadados, ela reverte todos os dados binários em dados legíveis.Ou seja, o Reflection converte informações binárias (de baixo nível) em linguagem legível por humanos (alto nível) e permite que humanos (desenvolvedores) manipulem os dados e o comportamento de um aplicativo em tempo de execução.
 
@@ -1900,7 +1899,7 @@ O namespace System.Reflection contém várias classes que podem ser usadas para 
 | ParameterInfo  |  Representa uma declaração de parâmetro para um método ou construtor. Isso permite determinar o tipo de parâmetro, seu nome e outras propriedades. | 		
 | PropertyInfo  |  Representa uma propriedade definida em sua classe e contém propriedades como o nome e o tipo da propriedade | 		
 	
-### Obter informações do assembly (propriedades, métodos, eventos, interfaces, campos)
+###  22.21. <a name='Obterinformaesdoassemblypropriedadesmtodoseventosinterfacescampos'></a>Obter informações do assembly (propriedades, métodos, eventos, interfaces, campos)
 
 A classe System.Reflection.Assembly contém métodos e propriedades usadas para ler e manipular informações de um assembly em tempo de execução.
 
@@ -2067,7 +2066,7 @@ for (int i = 1; i <= 3; i++)
 }
 ```
 
-### Ler, Gravar e Invocar método de classe
+###  22.22. <a name='LerGravareInvocarmtododeclasse'></a>Ler, Gravar e Invocar método de classe
 
 O Reflection também pode ser usado para ler e gravar o valor real armazenado em uma propriedade da instância de alguma classe em tempo de execução. Para obter um valor da propriedade de um objeto especificado, utilize o operador typeof ou o método GetType para armazenar o tipo de Objeto. Depois especifique o metadados da propriedade com GetProperty. Por fim, use o método GetValue() para obter o valor da propriedade.
 
@@ -2137,7 +2136,7 @@ FirstName = Lakhtey - Age = 21
 Age = 21
 ```
 
-### Obter membros privados e membros estáticos de classe
+###  22.23. <a name='Obtermembrosprivadosemembrosestticosdeclasse'></a>Obter membros privados e membros estáticos de classe
 
 Por padrão, a reflexão é usada para obter todos os membros públicos, mas com alguns ajustes de código também pode ser útil encontrar membros particulares de um tipo. Para obter o membro privado, especificamos a enumeração BindingFlags.NonPublic no parâmetro dos métodos Type.GetFields() e Type.GetMethods(), etc.
 
@@ -2223,7 +2222,7 @@ Console.WriteLine(string.Format("Private Field Value: {0}", personobj.PrivateFie
 
 ```
 
-## Gerenciar o ciclo de vida do objeto 
+##  23. <a name='Gerenciarociclodevidadoobjeto'></a>Gerenciar o ciclo de vida do objeto 
 - **Gerenciar recursos não gerenciados; implementar IDisposable, incluindo interação com finalização; gerenciar IDisposable usando a instrução Using; gerenciar finalização e coleta de lixo**
 
 O ciclo de vida de um objeto é simplesmente o tempo entre quando um objeto é criado na memória e quando é destruído a partir dele. Fundamentalmente, o ciclo de vida de um objeto envolve as duas etapas a seguir:
@@ -2234,7 +2233,7 @@ Um bloco de memória está alocado. Esse bloco de memória é grande o suficient
     - **Garbage Collection (Coleta de lixo)**: o CLR libera a memória usada pelos objetos gerenciados
     - **Disposal**: é necessário liberar manualmente a memória implementando IDisposable para objetos não gerenciados.
 
-### Perdas de memória (Memory Leaks)
+###  23.1. <a name='PerdasdememriaMemoryLeaks'></a>Perdas de memória (Memory Leaks)
 
 Se um aplicativo não liberar o recurso alocado na memória após a conclusão do uso, ele criará um vazamento de memória porque a mesma memória alocada não está mais sendo usada pelo aplicativo. Se vazamentos de memória não forem gerenciados corretamente, o sistema acabará ficando sem memória; consequentemente, o sistema começa a ficar lento e o usuário não consegue fechar o aplicativo, sendo necessário é reiniciar o computador. A seguir, algumas causas comuns de vazamento de memória:
 1.	**Mantendo referências a objetos gerenciados por um longo tempo**: Se as referências de um objeto gerenciado permanecerem mais longas do que o necessário, os contadores de desempenho poderão mostrar um aumento constante no consumo de memória e poderá ocorrer uma OutOfMemoryException. Isso pode ocorrer devido a um escopo global variável, porque o GC não pode destruir uma variável ativa, mesmo que ela não esteja mais sendo usada por um aplicativo. O desenvolvedor precisa lidar com isso informando quanto tempo uma variável pode manter uma referência e destruí-la depois que ela não é mais necessária.
@@ -2242,7 +2241,7 @@ Se um aplicativo não liberar o recurso alocado na memória após a conclusão d
 2.	**Referência estática**: Se um objeto for referenciado por um campo estático, ele nunca será liberado. Tais objetos se tornam duradouros. O desenvolvedor precisa garantir que objetos de campo estático desnecessários sejam destruídos quando terminarem de ser usado pelo aplicativo
 3.	**Evento com a falta de inscrição**: Se um manipulador de eventos estiver inscrito (+=), o publicador do evento manterá uma referência ao assinante por meio do delegado do manipulador de eventos (assumindo que o delegado seja um método de instância). Se o editor viver mais que o assinante, ele manterá o assinante ativo, mesmo quando não houver outras referências ao assinante. Essa é a causa do vazamento de memória quando a desinscrição de um evento não está definida. O desenvolvedor precisa sempre cancelar a inscrição (-=) do evento com um manipulador igual.
 
-### GARBAGE COLLECTOR
+###  23.2. <a name='GARBAGECOLLECTOR'></a>GARBAGE COLLECTOR
 
 Quando programamos em C ou C++, muitos objetos requerem que façamos a alocação de seus recursos em sua declaração, antes dos objetos poderem ser utilizados com segurança. Liberar estes recursos de volta ao pool de memória livre também é responsabilidade do programador. Se os recursos não forem liberados, dizemos que o código está com vazamento de memória e mais recursos serão consumidos sem necessidade. Por outro lado, se os recursos forem liberados prematuramente, perda de dados, áreas de memória corrompidas e erros de ponteiros nulos podem ocorrer.
 
@@ -2258,13 +2257,13 @@ Você não pode destruir um objeto explicitamente no código, ou seja, você nã
 
 O Garbage Collector foi implementado em uma thread em separado, sempre rodando no back end. Como uma thread separada ocasiona um overhead extra, a thread do Garbage Collector tem a prioridade mais baixa. Mas quando o Sistema não encontra mais espaço no heap gerenciado, a thread do Garbage Collector recebe prioridade REALTIME (é a mais alta prioridade no Windows) e sai recolhendo todos os objetos que não são mais utilizados.
 
-### Benefícios do Garbage Collector
+###  23.3. <a name='BenefciosdoGarbageCollector'></a>Benefícios do Garbage Collector
 - Permite que os desenvolvedores escrevam aplicativos sem se preocupar em liberar memória manualmente.
 - Aloca memória em um heap gerenciado. Essa alocação de objetos é feito com o máximo de eficiência.
 - Recolhe objetos que não estão sendo utilizados e limpa a memória.
 - Ativa a segurança da memória, mantendo os objetos em memória em seu devido lugar, impedindo que um objeto utilize conteúdo de outro objeto.
 
-### O heap gerenciado
+###  23.4. <a name='Oheapgerenciado'></a>O heap gerenciado
 
 Há dois lugares na memória onde o CLR (Commom Language Runtime) armazena itens enquanto o código é executado. Um é a stack; o outro é o heap. Em uma simplificação exagerada, ostack controla o que está executando no seu código e o heap controla os objetosgrandes com um ponteiro na stack apontado para ele. Mas, basicamente, essa é a distinção entre os dois tipos de memória. A stack é limpa automaticamente pelo CLR no final de um método, já o heap é gerenciada pelo Garbage Collector. Depois que o Garbage Collector é inicializado pelo CLR, elechama um método VirtualAlloc do Win32 que aloca um segmento contígua deespaço de endereçode memória para armazenar objetos ou processos. Esta memória é chamada de heap gerenciado. 
 - Existe um heap gerenciado para cada processo gerenciado. 
@@ -2275,14 +2274,14 @@ Enquanto os espaços de endereços estão disponíveis no heap gerenciado, o run
 No entanto, a memória não é infinita. Eventualmente, o Garbage Collector deve executar uma coleta, a fim de liberar memória. O motor de otimização do Garbage Collector determina o melhor momento para realizar a coleta, com base nas alocações feitas. Quando uma coleta é disparada, o Garbage Collectorchama um método VirtualFree do Win32que limpa a memória ocupada por objetos sem uso. Este processo “compacta” objetos em uso, os reorganiza para ficarem juntos e o espaço excedente é removido. Assim o heap fica menor, ocupando menos memória. Isto assegura que objetos alocados juntos continuem juntos no heap gerenciado, preservando sua localização.
 A frequência e duração da intervenção das coletas é resultado do volume de alocações e da quantidade de memória restante no heap gerenciado.
 
-### Gerações
+###  23.5. <a name='Geraes'></a>Gerações
 
 Os objetos que são alocados na heap acabam sendo divididos em três grupos, também chamados de gerações, para poder lidar com **objetos de vida útil longa** e **objetos de vida útil curta**. A coleta ocorre primeiro com os objetos de vida útil curta, que normalmente ocupam uma pequena parte do heap.Existem 3 gerações de objetos no heap:
 - **Geração 0**: é a primeira geração onde um objeto é alocado. Assim que algo é alocado na heap, o objeto alocado é colocado imediatamente como sendo parte da geração 0; Um exemplo de objeto de vida curta são variáveis temporárias. A coleta ocorre mais frequentemente nesta geração.
 - **Geração 1**: trata-se de uma geração de transição, onde objetos que são utilizados de maneira “média”,de vida curta, são alocados. Serve como um buffer entre objetos de vida curta e objetos de vida longa.
 - **Geração 2**: é uma geração que contém objetos que são utilizados por mais tempo, de vida longa, e que, por isso, precisam existir na memória por um tempo maior. Um exemplo deste tipo é um objeto de uma aplicação servidor que contém dados estáticos que se mantém ativos durante o processo.
 
-### O ciclo de trabalho do Garbage Collector na heap
+###  23.6. <a name='OciclodetrabalhodoGarbageCollectornaheap'></a>O ciclo de trabalho do Garbage Collector na heap
 
 O que o Garbage Collector faz basicamente é migrar os objetos entre estas três áreas distintas e eliminar as áreas de memória associadas a objetos que não são mais utilizados. Seguindo o seguinte ciclo de análise:
 1.	Suspenda todos os threads gerenciados, exceto o thread que acionou o Garbage Collection.
@@ -2299,7 +2298,7 @@ A coleta ocorre em gerações específicas quando as condições permitem.É imp
 
 O Garbage Collector trabalha em ciclos de análise sobre as gerações que existem na heap. O que diferencia o funcionamento do Garbage Collector sobre as gerações é a peridiocidade da inspeção: a geração 0, por ser menor na maioria das vezes, sofre análises do Garbage Collector mais frequentes do que as gerações 1 e 2 por exemplo. Nestas análises, o que o Garbage Collector faz é verificar se os integrantes das gerações estão ainda sendo utilizados e, caso algum integrante não seja mais necessário, este é removido, fazendo com que a área de memória correspondente seja liberada e fique disponível para novas alocações.
 
-### Sobreviventes e promoções
+###  23.7. <a name='Sobreviventesepromoes'></a>Sobreviventes e promoções
 
 Os objetos são inicialmente alocados na geração 0 – portanto, na geração que sofre coletas mais rápidas – porque a CLR supõe que estes objetos não serão mais necessários muito rapidamente, o que faria com que estes objetos fossem removidos rapidamente da memória. E isso é verdade para a maioria dos cenários. Porém, alguns objetos podem precisar sobreviver por mais de um ciclo de análise do garbage collector.
 
@@ -2307,7 +2306,7 @@ Objetos não recolhidos durante uma coleta são conhecidos como sobreviventes e 
 
 Esse processo de promoção pode tornar a gerência de memória um processo muito lento, já que esse deslocamento de gerações pode exigir uma quantidade de processamento computacional considerável, dependendo da quantidade de objetos alocados. Por isso, o CLR sempre está “supervisionando” o trabalho do Garbage Collector. Se o Garbage Collector passa a detectar que a taxa de sobrevivência de objetos em uma determinada geração é muito alta, a CLR aumenta o tamanho da geração em questão, evitando que as gerações tenham seu tamanho estourado frequentemente. A CLR sempre tenta equilibrar os ciclos de análise do Garbage Collector e o tamanho das gerações – as gerações também não podem ser sempre expandidas, pois isso deixaria o sistema operacional sem memória em um curto espaço de tempo. Ou seja, O CLR faz o balanço continuamente de duas prioridades: não deixar que o conjunto de trabalho de um aplicativo fique muito grande e não deixar a coleta tomar muito tempo.
  
-### Gerações e segmentos efêmeros
+###  23.8. <a name='Geraesesegmentosefmeros'></a>Gerações e segmentos efêmeros
 
 O CLR e o Garbage Collector supõe que os objetos que fazem parte das gerações 0 e 1 terão um ciclo de vida muito curto, sendo eliminados rapidamente da memória. Por isso, estas gerações também são conhecidas como gerações efêmeras, pelo fato dos objetos neles serem de vida curta.
 
@@ -2326,11 +2325,11 @@ Segmentos efêmeros podem incluir objetos geração 2. Objetos geração 2 podem
 
 A quantidade de memória liberada é proporcional ao espaço ocupado pelos objetos inativos.A linguagem C# fornece métodos especiais que são usados para liberar a instância de uma classe a partir da memória, são eles: Finalize() e Dispose().
 
-### Gerenciando recursos não gerenciados
+###  23.9. <a name='Gerenciandorecursosnogerenciados'></a>Gerenciando recursos não gerenciados
 
 Tudo isso seria suficiente se você estivesse trabalhando apenas com recursos gerenciados. Manter objetos como seqüências de caracteres, números e outros tipos gerenciados é manuseado completamente pelo coletor de lixo. Mas recursos não gerenciados como uma conexão de rede, identificador de arquivo, identificador de janela, é necessário liberar explicitamente esses itens. Caso contrário, você receberá erros como "Este arquivo está em uso" ou não poderá se conectar ao seu banco de dados porque todas as conexões estão em uso.
 
-### Finalize ~
+###  23.10. <a name='Finalize'></a>Finalize ~
 
 Por esse motivo, o C# suporta o conceito de finalização. Esse mecanismo permite que um tipo seja limpo antes da coleta de lixo. É importante entender que um finalizador de C# não é o mesmo que um destruidor de C++. Os destruidores de C++ podem ser chamados determinísticos, pois você sabe quando eles serão executados. Em C#, no entanto, você não sabe quando o GC chamará o método Finalize de um objeto, portanto, esse processo é chamado de finalização não determinística.
 
@@ -2391,7 +2390,7 @@ Os finalizadores devem ser usados somente quando necessário, pois:
 
 Pode ser utilizado durante o uso de qualquer recurso não gerenciado como um Stream de arquivo declarado no nível de classe. Podemos não estar sabendo em que fase ou etapa deve ser apropriada para fechar o arquivo. Este objeto está sendo usado em muitos lugares no aplicativo. Portanto, neste cenário o Finalize pode ser apropriado onde o recurso não gerenciado pode ser liberado.
 
-### Disposal
+###  23.11. <a name='Disposal'></a>Disposal
 
 O método Dispose() é chamado para liberar recursos que GC não é capaz de liberar uma vez que não dispõe de informações para reivindicar a memória desses recursos como manipuladores de arquivos, manipuladores de janelas, sockets de rede, conexões de banco de dados, etc, tão logo o objeto usando o recurso não esta mais sendo usado. 
 
@@ -2434,7 +2433,7 @@ File.Delete("temp.dat");
 
 Mas e se uma exceção ocorresse antes que stream.Dispose() fosse chamado? Para garantir que seus recursos sejam sempre limpos, você precisa agrupar todos os tipos que implementam IDisposable em uma instrução try/finally.
 
-### Try-finally
+###  23.12. <a name='Try-finally'></a>Try-finally
 
 É o jeito mais antigo de consumir recursos desde que using foi implementado no .NET Framework. Uma regra básica ao se consumir um recurso é garantir o sucesso de quem for utilizá-lo. No bloco finally vai a chamada explícita ao método Dispose. É seguro, pois o bloco finally sempre será executado. 
 
@@ -2460,7 +2459,7 @@ finally
 }
 ```
 
-### Using
+###  23.13. <a name='Using'></a>Using
 
 Como o uso dos tipos que implementam IDisposable em uma instrução try/finally é muito comum, o C# possui uma instrução especial para simplicar isso: a instrução using. A instrução using é convertida pelo compilador em uma instrução try/finally que faz uma chamada implícita ao método Dispose no objeto. Por esse motivo, a instrução using pode ser usada apenas com tipos que implementam IDisposable, como StreamReader/StreamWriter, DataTable.
 
@@ -2500,7 +2499,7 @@ using (myClass obj = new myClass()) { }
 Console.WriteLine("End");
 ```
 
-### Implementando IDisposable e um finalizador
+###  23.14. <a name='ImplementandoIDisposableeumfinalizador'></a>Implementando IDisposable e um finalizador
 
 O método Finalize não pode ser chamado explicitamente no código. Só pode haver a implementação da interface IDisposable, via declaração do destruidor, e deixar o GC realizar o seu serviço que é o de chamar o Finalize quando os objetos se tornam inacessíveis. É recomendável implementar os métodos Finalize e Dispose em conjunto, se você precisar implementar o método Finalize. Após a compilação o destruidor se torna o método Finalize.
 
@@ -2576,7 +2575,7 @@ A lista a seguir resume as regras e conceitos de gerenciamento de recursos:
 - Após liberar recursos, o destruidor deve chamarGC.SuppressFinalize, para que o objeto possa pular a fila de finalização.
 - Para evitar confusão, idealmente, uma classe não deve incluir recursos gerenciados e não gerenciados. Se a classe tiver recursos não gerenciados, deverá gerenciar apenas um recurso
 
-### WeakReference - Referências fracas
+###  23.15. <a name='WeakReference-Refernciasfracas'></a>WeakReference - Referências fracas
 
 Um WeakReference permite que o coletor de lixo colete o objeto enquanto ainda permite que o aplicativo o acesse. Uma referência fraca é válida somente durante o período indeterminado até que o objeto seja coletado quando não há nenhuma referência forte. Quando você usa uma referência fraca, o aplicativo ainda pode obter uma referência forte para o objeto, o que impede que ele seja coletado. No entanto, sempre há o risco de o coletor de lixo obter o objeto primeiro antes de uma referência forte ser restabelecida.
 
@@ -2655,7 +2654,7 @@ A função GetData verifica se o WeakReference ainda contém dados. Caso contrá
 
 Usar o WeakReference não é uma solução completa para um cenário de armazenamento em cache. Se você deseja implementar um cache, defina um algoritmo que decida quais itens devem ser removidos do cache. Ao remover, você transforma uma referência em WeakReference e deixa para o coletor de lixo.
 
-## Manipular cadeias de caracteres 
+##  24. <a name='Manipularcadeiasdecaracteres'></a>Manipular cadeias de caracteres 
 - **Manipular cadeias de caracteres usando as classes StringBuilder, StringWriter e StringReader; pesquisar cadeias de caracteres; enumerar métodos de cadeias de caracteres; formatar cadeias de caracteres; usar interpolação de cadeia($)**
 
 Strings são diferentes de outros tipos de dados. Os programas geralmente os tratam como se fossem qualquer outro dado de valor, mas nos bastidores a classe string é notavelmente complexa. Por exemplo, se você entender Como as strings são armazenadas, saberá quando seria melhor usar a classe StringBuilder em vez de simplesmente concatenar as strings juntas.
@@ -2668,7 +2667,7 @@ Uma das características mais incomuns do Strings é que eles são imutáveis. I
 
 Para economizar memória, o CLR mantém uma tabela chamada pool interno que contém uma única referência a cada único valor de texto usado por um programa. Qualquer variável String que se refere a uma parte específica do texto é na verdade uma referência ao pool interno. Múltiplas Strings que representam o mesmo valor referem-se à mesma entrada no pool interno.Tudo isso requer alguma sobrecarga, portanto, trabalhar com Strings não é tão rápido quanto trabalhar com tipos de valor. Se um programa deve executar um grande número de concatenações, cada um cria uma nova instância de String que deve ser internada e que leva tempo. Nesse caso, o uso da classe StringBuilder pode oferecer melhor desempenho. 
 
-### Construtores de String
+###  24.1. <a name='ConstrutoresdeString'></a>Construtores de String
 
 Três das maneiras mais comuns de inicializar uma variável String são:
 - Setagem por uma string literal. (string mystring = "test";)
@@ -2707,7 +2706,7 @@ string indent = newstring(' ', 4 * i);
 
 A maioria dos valores de String é criada por literais de string, texto digitado pelo usuário ou pelos resultados de cálculos, mas os construtores de String às vezes podem ser úteis.
 
-### Campos e propriedades da sequência
+###  24.2. <a name='Camposepropriedadesdasequncia'></a>Campos e propriedades da sequência
 
 A classe String fornece apenas três campos e propriedades: 
 - **String.Empty**: que retorna um objeto que representa uma sequência vazia. Você pode usar esse valor para definir o valor de uma string ou para ver se uma string contém um valor vazio. (Como alternativa, você pode usar a string vazia literal "".)
@@ -2745,7 +2744,7 @@ int index = (int)ch - (int)'A';
 }
 ```
 
-### Imutabilidade
+###  24.3. <a name='Imutabilidade'></a>Imutabilidade
 
 String é usada para armazenar valores de texto. String é imutável, o que significa que, uma vez que uma variável de string armazena algum texto, ela não pode editá-lo novamente; o texto é armazenado como uma coleção somente leitura de objetos Char. Portanto, sempre que o valor de uma variável de string é atualizado, ele recria uma instância para literais de string, o que não é bom em termos de memória e consumo de processo. O código abaixo parece inocente, mas criará uma nova string para cada iteração no seu loop. Ele usa muita memória desnecessária e mostra por que você deve ter cuidado ao trabalhar com seqüências de caracteres.
 
@@ -2770,7 +2769,7 @@ Esse código será executado 100.000 vezes e sempre que criará uma nova string.
 
 Ao trabalhar com um número tão grande de operações de string, você deve ter em mente que a string é imutável e que o .NET Framework oferece algumas classes auxiliares especiais ao lidar com strings.
 
-### Stringbuilder
+###  24.4. <a name='Stringbuilder'></a>Stringbuilder
 
 StringBuilder é uma classe de System.Text que fornece melhor desempenho ao manipular dados de texto de uma maneira muito melhor que um System.String tradicional. StringBuilder é mutável, o que significa que os dados de texto podem ser editável. Seu método Append ajuda a concatenar os dados de texto, pois cria um buffer de sequência de caracteres que fornece melhor desempenho nessas situações. 
 
@@ -2854,7 +2853,7 @@ A Tabela abaixo descreve os métodos mais úteis da classe StringBuilder.
 	
 Algumas APIs no .NET Framework esperam que um TextWriter ou TextReader funcione. Essas APIs não podem funcionar diretamente com uma string ou com o StringBuilder. Por isso, o .NET Framework adiciona uma classe StringReader e StringWriter. Essas classes adaptam a interface do StringBuilder para que possam ser usadas em locais onde é esperado um TextWriter ou TextReader. 
 
-### StringReader
+###  24.5. <a name='StringReader'></a>StringReader
 
 StringReader é uma classe do System.IO usada para ler linhas de uma string. Com StringReader, podemos ler um caractere com o método Read ou ReadAsync e uma string inteira com o método ReadToEnd ou ReadToEndAsync. Esse tipo ajuda a acessar dados da string por meio de uma interface orientada a fluxo (Stream).A classe StringReader fornece uma implementação TextReader que lê partes de dados obtidas de um StringBuilder subjacente. Ele fornece métodos que facilitam a leitura seqüencial de partes de texto de uma string.
 
@@ -2887,7 +2886,7 @@ while ((line = reader.ReadLine()) != null)
 }
 ```
 
-### StringWriter
+###  24.6. <a name='StringWriter'></a>StringWriter
 
 StringWriter é uma classe do System.IO. É usado para gravar em uma classe StringBuilder. Com StringWriter, podemos escrever um caractere/string com o método Write ou WriteAsync e uma linha inteira de string com o método WriteLine ou WriteLineAsync. É uma maneira eficiente de usar o StringBuilder com o StringWriter para manipular a string. A classe StringWriter fornece métodos que facilitam a gravação sequencial de valores em uma string. A Tabela a seguir descreve os métodos mais úteis do StringWriter.
 
@@ -3002,7 +3001,7 @@ public class StringReadWrite
 //Thank you!
 ```
 
-### Procurando por Strings
+###  24.7. <a name='ProcurandoporStrings'></a>Procurando por Strings
 
 Ao trabalhar com cadeias de caracteres, você costuma procurar uma substring dentro de outra cadeia de caracteres, para analisar algum conteúdo ou verificar a entrada válida do usuário ou outro cenário.A classe String oferece alguns métodos que podem ajudá-lo a executar todos os tipos de ações de pesquisa. Os mais comuns são IndexOf, LastIndexOf, StartsWith, EndsWith e SubString.
 
@@ -3029,7 +3028,7 @@ foreach (string name in names)
 //Nicole Norris
 ```
 
-### Enumerando Strings
+###  24.8. <a name='EnumerandoStrings'></a>Enumerando Strings
 
 Uma string é uma matriz de caracteres. Você pode enumerar uma sequência como se fosse uma coleção típica. Como uma string implementa IEnumerable e IEnumerable<Char>, expõe o método GetEnumerator que você pode usar para iterar sobre uma string.
 
@@ -3082,7 +3081,7 @@ As String possuem muitos métodos e propriedades que ajudam a manipular dados de
 | ToCharArray  |  Retornar uma nova matriz de caracteres que contém um caractere de uma sequência | ```value2.ToCharArray()``` |
 | Trim  |  Remova os espaços em branco do início e do final de uma string. |  ```value2.Trim()```|
 
-### Formatando strings
+###  24.9. <a name='Formatandostrings'></a>Formatando strings
 
 Ao exibir seqüências de caracteres para o usuário, você deseja garantir que elas estejam no formato correto. Especialmente ao trabalhar com dados sensíveis à cultura, como DateTime ou números, é importante garantir que a sequência seja exibida de maneira adequada aos usuários atuais e suas configurações.
 
@@ -3090,7 +3089,7 @@ Formatar um valor para exibição é uma conversão de tipo particularmente impo
 - **Formatação padrão**: permitem determinar como você deseja que um valor seja exibido em um nível alto. As cadeias de formatação padrão reconhecem a localidade, portanto, permitem que o programa produza uma saída apropriada para a localidade do computador. Por exemplo, a sequência de formato de data “d” indica um padrão de data curto e produz um resultado semelhante a 14/03/2014 nos Estados Unidos ou 14/03/2014 na França.
 - **Formatação personalizadas**: permitem criar formatos que não são fornecidos pelas seqüências de formatação padrão. Por exemplo, a instrução a seguir produz um resultado semelhante ao: São agora 14 horas. Console.WriteLine (string.Format ("São agora {0: HH} horas", DateTime.Now)).
 
-### ToString
+###  24.10. <a name='ToString'></a>ToString
 
 A classe de objeto fornece um método ToString que todas as outras classes herdam. Por padrão, esse método retorna o nome do tipo de um objeto como uma String, mas a maioria das classes para as quais faz sentido substitui esse método para retornar o valor do objeto como uma String. Por exemplo, se uma variável flutuante mantiver o valor 1,23, seu método ToString retornará o valor "1,23" como uma sequência. Por outro lado, se você definir uma classe Employee, por padrão, o método ToString retornará o nome da classe, semelhante ao Formatting.Employee. Se você usar o método ToString de uma variável sem parâmetros, obterá uma representação padrão de seu valor. 
 
@@ -3186,7 +3185,7 @@ Console.WriteLine(p.ToString("fsa")); // John, Doe(24)
 
 ```
 
-### IFormatProvider e IFormattable
+###  24.11. <a name='IFormatProvidereIFormattable'></a>IFormatProvider e IFormattable
 
 Ao formatar seqüências de caracteres, você também pode usar um IFormatProvider. O IFormatProvider possui um método, GetFormat (Type), que retorna informações de formatação específicas para formatar um tipo. Todos os objetos CultureInfo implementam IFormatProvider. O objeto CultureInfo retorna um NumberFormatInfo ou DateTimeFormatInfo específico da cultura se uma sequência de caracteres ou DateTime estiver formatada. Dessa forma, você pode formatar uma string como cultura específica, passando um objeto CultureInfo para o método ToString.
 
@@ -3205,7 +3204,7 @@ Console.WriteLine(result); // Displays ‘a: 1, b: 2’
 
 Os métodos ToString e String.Format entendem centenas de seqüências de caracteres de formato padrão e personalizadas. Objetos são de vários tipos e alguns são raramente usados. Para cada tipo, os dados são armazenados ou exibidos em um formato diferente. Alguns dos formatos estão listados abaixo:
 
-### Formatos numéricos padrão
+###  24.12. <a name='Formatosnumricospadro'></a>Formatos numéricos padrão
 
 | Especificador | Descrição | Exemplo |
 |:----------|------|---------------------|
@@ -3237,7 +3236,7 @@ Formatos DateTime padrão
 
 Além desses formatos padrão, a estrutura DateTime fornece quatro métodos que produzem resultados semelhantes aos especificadores dos formatos d, D, te T. Esses métodos são ToShortDateString, ToLongDateString, ToShortTimeString e ToLongTimeString
 
-### Controle de espaçamento
+###  24.13. <a name='Controledeespaamento'></a>Controle de espaçamento
 
 O espaçamento é útil para formatar a saída. String pode ajudar a formatar o espaçamento.
 ```bash
@@ -3248,7 +3247,7 @@ Console.WriteLine("Name {0,10} | Age {1, 10}", name, age);
 ```
 
 
-### Alinhadores de controle 
+###  24.14. <a name='Alinhadoresdecontrole'></a>Alinhadores de controle 
 
 Por padrão, as strings estão alinhadas à direita. Para criar uma sequência alinhada à esquerda em um campo, você precisa usar um sinal negativo, como {0, -5} para definir um campo alinhado à direita de 5 caracteres.
 ```bash
@@ -3257,7 +3256,7 @@ string name = "Ali";
 Console.WriteLine("- {0,-8} |end", name);
 ```
 
-### Interpolação de Strings
+###  24.15. <a name='InterpolaodeStrings'></a>Interpolação de Strings
 
 O recurso interpolação de cadeia de caracteres baseia-se no recurso formatação composta e fornece uma sintaxe mais legível e conveniente para incluir resultados de expressão formatada em uma cadeia de caracteres de resultado. Este recurso está disponível a partir de C# 6. Para identificar uma literal de cadeia de caracteres como uma cadeia de caracteres interpolada, preceda-o com o símbolo $. Você pode inserir qualquer expressão C# válida que retorna um valor em uma cadeia de caracteres interpolada. No seguinte exemplo, assim que uma expressão é avaliada, o resultado é convertido em uma cadeia de caracteres e incluído em uma cadeia de caracteres de resultado:
 
@@ -3332,7 +3331,7 @@ Console.WriteLine($"|{"Harmonic",NameAlignment}|{2 / (1 / a + 1 / b),ValueAlignm
 
 Como mostra a saída de exemplo, se o comprimento do resultado da expressão formatada exceder a largura do campo especificada, o valor do alinhamento será ignorado.
 
-### Como usar seqüências de escape em uma sequência interpolada
+###  24.16. <a name='Comousarseqnciasdeescapeemumasequnciainterpolada'></a>Como usar seqüências de escape em uma sequência interpolada
 
 Seqüências de caracteres interpoladas suportam todas as seqüências de escape que podem ser usadas em literais de seqüência de caracteres comuns. Para obter mais informações, consulte Sequências de escape de string.
 
@@ -3357,7 +3356,7 @@ Console.WriteLine(verbatimInterpolated);
 ```
 {% endraw %}
 
-### Como usar um operador condicional ternário
+###  24.17. <a name='Comousarumoperadorcondicionalternrio'></a>Como usar um operador condicional ternário
 
 Como os dois pontos ```(":")``` têm um significado especial em um item com uma expressão de interpolação, para usar um operador condicional em uma expressão, coloque-o entre parênteses, como mostra o exemplo a seguir:
 
@@ -3370,7 +3369,7 @@ for (int i = 0; i < 7; i++)
 
 ```
 
-### Como criar uma string de resultados específica da cultura com interpolação de string
+###  24.18. <a name='Comocriarumastringderesultadosespecficadaculturacominterpolaodestring'></a>Como criar uma string de resultados específica da cultura com interpolação de string
 
 Por padrão, uma cadeia de caracteres interpolada usa a cultura atual definida pela propriedade CultureInfo.CurrentCulture para todas as operações de formatação. Use a conversão implícita de uma seqüência de caracteres interpolada em uma instância System.FormattableString e chame seu método ToString (IFormatProvider) para criar uma sequência de resultados específica da cultura. O exemplo a seguir mostra como fazer isso:
 
@@ -3396,7 +3395,7 @@ var cultureSpecificMessage = message.ToString(culture);
 
 Como o exemplo mostra, você pode usar uma instância FormattableString para gerar várias seqüências de resultados para várias culturas.
 
-### Como criar uma sequência de resultados usando a cultura invariável
+###  24.19. <a name='Comocriarumasequnciaderesultadosusandoaculturainvarivel'></a>Como criar uma sequência de resultados usando a cultura invariável
 
 Junto com o método FormattableString.ToString (IFormatProvider), você pode usar o método estático FormattableString.Invariant para resolver uma seqüência de caracteres interpolada em uma seqüência de resultados da InvariantCulture. O exemplo a seguir mostra como fazer isso:
 
@@ -3405,7 +3404,7 @@ string messageInInvariantCulture = FormattableString.Invariant($"Date and time i
 Console.WriteLine(messageInInvariantCulture);
 ```
 
-### Caracteres especiais
+###  24.20. <a name='Caracteresespeciais'></a>Caracteres especiais
 
 {% raw %}
 
