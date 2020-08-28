@@ -3,6 +3,11 @@
 GitHub Pages:
 
 1. [Criar_usar_tipos](https://shyoutarou.github.io/Exam-70-483_Criar_usar_tipos/)
+2. [Gerenciar_fluxo]()
+3. [Acesso_dados]()
+4. [Depurar_segurança]()
+5. [Csharp8]()
+5. [Questions]()
 
 A Microsoft oferece atualmente quatro certificações MCSD com base em várias tecnologias
 - MCSD: Windows Store Apps
@@ -15,7 +20,7 @@ The MCSD: Windows Store Apps can be achieved by passing three exams:
 - Essentials of Developing Windows Store Apps Using C# (Exam 70-484) **Esse exame foi desativado**
 -Advanced Windows Store App Development Using C# (Exam 70-485) **Esse exame foi desativado**
 
-### Exame 70-483/Curso 20483B
+###  1. <a name='Exame70-483Curso20483B'></a>Exame 70-483/Curso 20483B
 
 **Programação em C#**
 Este exame é destinado a desenvolvedores com um ano de experiência ou mais em programação de lógica de aplicativo/negócio essencial para diversos tipos de aplicativos e plataformas de hardware/software usando C#.
@@ -42,7 +47,7 @@ Este exame mede sua habilidade em executar as tarefas técnicas listadas abaixo.
 
 Observação: Existem atualizações de exame efetivas a partir de quinta-feira, 14 de dezembro de 2017. Para aprender mais sobre estas mudanças e como elas afetam as habilidades medidas, por favor baixe e reveja o Exam 483 change document.
 
-### Criar e usar tipos (25–30%)
+###  2. <a name='Criareusartipos2530'></a>Criar e usar tipos (25–30%)
 - **Criar tipos** 
     - Criar tipos de valor, incluindo structs e num; criar tipos de referência, tipos genéricos, variáveis estáticas
 - **Consumir tipos**
@@ -58,7 +63,7 @@ Observação: Existem atualizações de exame efetivas a partir de quinta-feira,
 - **Manipular cadeias de caracteres** 
     - Manipular cadeias de caracteres usando as classes StringBuilder, StringWriter e StringReader; pesquisar cadeias de caracteres; enumerar métodos de cadeias de caracteres; formatar cadeias de caracteres; usar interpolação de cadeia
 
-### Gerenciar fluxo de programa (25–30%)
+###  3. <a name='Gerenciarfluxodeprograma2530'></a>Gerenciar fluxo de programa (25–30%)
 - **Implementar processamento multithreading e assíncrono**
     - Usar a biblioteca Task Parallel, incluindo o Parallel.For method, PLINQ, Tasks; gerar threads usando ThreadPool; desbloquear a UI; usar palavras-chave async e await; gerenciar dados usando coleções simultâneas
 - **Gerenciar multithreading** 
@@ -70,7 +75,7 @@ Observação: Existem atualizações de exame efetivas a partir de quinta-feira,
 - **Implementar manipulação de exceções** 
     - Manipular tipos de exceções, incluindo exceções SQL, exceções de rede (network exceptions), exceções de comunicação (communication exceptions), exceções de tempo limite de rede (network timeout exceptions); usar declarações de captura; usar uma classe base de uma exceção; implementar blocos try-catch-finally; lançar exceções; relançar uma exceção; criar exceções personalizadas; manipular exceções internas (inner exceptions); manipular exceções agregadas(aggregate exception)
 
-### Implementar acesso aos dados (25–30%)
+###  4. <a name='Implementaracessoaosdados2530'></a>Implementar acesso aos dados (25–30%)
 - **Realizar operações de E/S** 
     - Ler e escrever arquivos e fluxos; ler e escrever a partir da rede usando classes no namespace System.Net; implementar operações de E/S assíncronas
 - **Dados de consumo**  
@@ -82,7 +87,7 @@ Observação: Existem atualizações de exame efetivas a partir de quinta-feira,
 - **Armazenar dados e recuperar dados de coleções**  
     - Armazenar e recuperar dados usando dicionários, matrizes, listas, conjuntos e filas; escolher um tipo de coleção; inicializar uma coleção; adicionar e remover itens de uma coleção; usar coleções tipificadas vs. coleções não tipificadas; implementar coleções personalizadas; implementar interfaces de coleções
 
-### Depurar aplicativos e implementar segurança (25–30%)
+###  5. <a name='Depuraraplicativoseimplementarsegurana2530'></a>Depurar aplicativos e implementar segurança (25–30%)
 - **Validar entrada de aplicativo** 
     - Validar dados JSON; escolher o tipo de coleta de dados adequado; gerenciar integridade de dados; avaliar uma expressão regular para validar o formato de entrada; usar funções internas para validar tipos e conteúdos
 - **Realizar criptografia simétrica e assimétrica** 
@@ -106,7 +111,7 @@ C# or VB programming skills are required to pass a number of other MCSD exams
 - Developing Microsoft Azure and Web Services (70-487)
 - More... See www.microsoft.com/learning for more information
 
-## VCE/FILE
+##  1. <a name='VCEFILE'></a>VCE FILE
 
 Um arquivo Visual CertExam exame podem ser criados e modificados usando um aplicativo incluído no software Visual CertExam Suite, enquanto outro aplicativo também vem com o programa Visual CertExam Suíte é usado para tirar esses testes ou exames armazenados em um arquivo exame CertExam Visual. O programa Visual CertExam Designer é implementado com um conjunto de funcionalidades utilizadas para a inserção de perguntas e respostas de múltipla escolha em um teste ou exame que pode ser salva como um arquivo de exame CertExam Visual. O aplicativo Visual CertExam Manager é por outro lado um programa que é usado para fazer os testes e exames armazenados em um arquivo exame Visual CertExam, e este software também oferece recursos utilizados na gestão e facilitar esses testes ou exames. O conteúdo de um arquivo de exame CertExam Visual é integrado com as especificações de codificação de dados utilizados para armazenar os dados inseridos pelo usuário Visual CertExam Designer no formato VCE. Afixada com o .vce extensão, esses testes e exames são geralmente utilizados para as avaliações de certificação ou avaliações. 
 
@@ -122,7 +127,7 @@ PS: Neste [examcollection](http://www.examcollection.com/70-536.html) tem mais e
 |**Exam Ref 70-483 Programming in C# (MCSD)**  | 25 julho 2013  | Wouter de Kort |
 |**MCSD Certification Toolkit (Exam 70-483): Programming in C#**  |  12 mai 2013 | Tiberiu Covaci, Gerry O'Brien, & 1 mais |
 
-## .NET Framework
+##  2. <a name='NETFramework'></a>.NET Framework
 
 O .NET Framework é uma iniciativa da empresa Microsoft, que visa uma plataforma única para desenvolvimento e execução de sistemas e aplicações. Todo e qualquer código gerado para .NET pode ser executado em qualquer dispositivo que possua um framework de tal plataforma. Com ideia semelhante à plataforma Java, o programador deixa de escrever código para um sistema ou dispositivo específico, e passa a escrever para a plataforma .NET. Aplicações escritas para ele funcionam em um ambiente de software controlado, em oposição a um ambiente de hardware, através de uma máquina virtual de aplicação. 
 
@@ -179,23 +184,23 @@ Se você é um desenvolvedor Web, algumas das melhorias que são encontradas na 
 - Controle/Redução de ViewState
 - A utilização do padrão MVC
 
-## Visual Studio IDE	
+##  3. <a name='VisualStudioIDE'></a>Visual Studio IDE	
 
-### Integrated Development Environment (IDE) Available Editions:	
+###  3.1. <a name='IntegratedDevelopmentEnvironmentIDEAvailableEditions:'></a>Integrated Development Environment (IDE) Available Editions:	
 - Ultimate          
 - Premium         
 - Professional	
 - Express
 - Community
-### Ultimate, Premium, Professional, Test Professional editions
+###  3.2. <a name='UltimatePremiumProfessionalTestProfessionaleditions'></a>Ultimate, Premium, Professional, Test Professional editions
 - Fornecer vários recursos para diferentes equipes de desenvolvimento
 - Varia em custo e licenciamento
-### Express edition
+###  3.3. <a name='Expressedition'></a>Express edition
 - Livre
 - Direcionado para plataforma específica (Web, C#, VB, etc.)
 - Não é possível utilizar extensões
 
-### Community edition
+###  3.4. <a name='Communityedition'></a>Community edition
 - Introduzido no final de 2014
 - Livre
 - Versão completa e extensível com poucas restrições
@@ -216,9 +221,9 @@ Se você é um desenvolvedor Web, algumas das melhorias que são encontradas na 
     - DirectX 9-capable video card that runs at 1024 x 768 orhigher display resolution
 
  
-## C# Basics
+##  4. <a name='CBasics'></a>C# Basics
 
-### CARACTERÍSTICAS DE C#
+###  4.1. <a name='CARACTERSTICASDEC'></a>CARACTERÍSTICAS DE C#
 
 O C# é uma linguagem de programação visual dirigida por eventos e totalmente orientada a objetos. Permite um novo grau de intercâmbio entre linguagens (componentes de software de diferentes linguagens podem interagir). Os desenvolvedores podem empacotar até software antigo, para trabalhar com novos programas C#. Além disso, os aplicativos C# podem interagir pela Internet usando padrões do setor, como SOAP (protocolo de acesso a objetos simples) e XML (linguagem de marcação extensível). 
 
@@ -243,7 +248,7 @@ Ele fornece os recursos que são mais importantes para os programadores, como pr
 |C# 7.0| .NET Core 2.0 | Visual Studio 2017 | - out variables <br> - Tuples   <br>  - Discards  <br>   <br> - Pattern Matching  <br> - Local functions  <br>  - Generalized async return types <br> - Numeric literal syntax improvements |
 |C# 8.0| .NET Core 3.0 | Visual Studio 2019 | - Readonly members <br> - Default interface methods  <br> - Using declarations <br> - Static local functions  <br>  - Disposable ref structs  <br> - Nullable reference types <br> - Asynchronous streams  <br> - Indices and ranges <br> - Null-coalescing assignment  <br> - Unmanaged constructed types <br>  - Stackalloc in nested expressions <br> - Enhancement of interpolated verbatim strings|
 
-### C# foi projetado com base em sete pontos básicos
+###  4.2. <a name='Cfoiprojetadocombaseemsetepontosbsicos'></a>C# foi projetado com base em sete pontos básicos
 
 | Pontos | Descrição |
 |:----------|------|
@@ -256,10 +261,10 @@ Ele fornece os recursos que são mais importantes para os programadores, como pr
 | Flexível  | - Classes e/ou métodos podem ser declarados como inseguros <br> - Habilitando o uso de ponteiros e outros itens necessários para usar outras APIs | 
  
 # CRIAR E USAR TIPOS (25–30%)
-## Criar tipos
+##  5. <a name='Criartipos'></a>Criar tipos
 - **Criar tipos de valor, incluindo structs e num; criar tipos de referência, tipos genéricos, variáveis estáticas.**
 
-### POO - PROGRAMAÇÃO ORIENTADA A OBJETOS
+###  5.1. <a name='POO-PROGRAMAOORIENTADAAOBJETOS'></a>POO - PROGRAMAÇÃO ORIENTADA A OBJETOS
 
 Essa colocação nos traz a um detalhe importante: a programação estruturada, quando bem feita, possui um desempenho superior ao que vemos na programação orientada a objetos. Isso ocorre pelo fato de ser um paradigma sequencial, em que cada linha de código é executada após a outra, sem muitos desvios, como vemos na POO. Além disso, o paradigma estruturado costuma permitir mais liberdades com o hardware, o que acaba auxiliando na questão desempenho. As vantagens do OOP são:
 - O código é dividido em grupos independentes
@@ -268,13 +273,13 @@ Essa colocação nos traz a um detalhe importante: a programação estruturada, 
 - Desacoplamento pode ser alcançado
 - Extensibilidade
 
-### Classes
+###  5.2. <a name='Classes'></a>Classes
 
 Uma classe é uma estrutura que abstrai um conjunto de objetos com características similares. Uma classe define o comportamento de seus objetos - através de métodos - e os estados possíveis destes objetos - através de atributos. Uma classe é um modelo usado para criar objetos
 - Fornece detalhes necessários para criar uma versão de software de um objeto real.
 - Uma classe é semelhante a um planta usada para construir edifícios. Um projeto pode ser usado para construir vários edifícios, uma classe pode ser usada para criar vários objetos
 
-### Objetos
+###  5.3. <a name='Objetos'></a>Objetos
 
 Um objeto, em programação orientada a objetos, é uma instância (ou seja, um exemplar) de uma classe. Um objeto é capaz de armazenar estados através de seus atributos e reagir a mensagens enviadas a ele, assim como se relacionar e enviar mensagens a outros objetos. 
 
@@ -288,7 +293,7 @@ Vários objetos podem ser criados com base em uma única classe. Apesar de cada 
 Exemplos: um objeto da classe "Funcionário" teria como atributos "nome", "endereço", "telefone", "CPF", etc 
 O conjunto de valores dos atributos de um determinado objeto é chamado de estado. 
 
-### Herança (Veja mais detalhes em Aplicar Hierarquia, mais abaixo)
+###  5.4. <a name='HeranaVejamaisdetalhesemAplicarHierarquiamaisabaixo'></a>Herança (Veja mais detalhes em Aplicar Hierarquia, mais abaixo)
 
 Herança é um princípio de orientação a objetos, que permite que classes compartilhem atributos e métodos, através de "heranças". Ela é usada na intenção de reaproveitar código ou comportamento generalizado ou especializar operações ou atributos.
 - Permite que uma classe reutilize o código de outra classe
@@ -327,7 +332,7 @@ Em C#, uma classe não pode herdar de várias classes, mas pode ser herdada em v
 
 Lembre-se, na herança ao criar um objeto de uma classe derivada, o compilador sempre executa suao construtor da classe base/pai primeiro e depois executa o construtor da classe filho. Se a mesma classe pai herdou de outra classe, o construtor dessa classe será executado primeiro e, em seguida, descerá ao nível de filho e neto para executar o construtor um após o outro.
 
-### Encapsulamento (Veja mais detalhes em Encapsulamento, mais abaixo)
+###  5.5. <a name='EncapsulamentoVejamaisdetalhesemEncapsulamentomaisabaixo'></a>Encapsulamento (Veja mais detalhes em Encapsulamento, mais abaixo)
 
 A maior parte das linguagens orientadas a objetos implementam o encapsulamento baseado em propriedades privadas, ligadas a métodos especiais chamados getters e setters, que irão retornar e setar o valor da propriedade, respectivamente. Essa atitude evita o acesso direto a propriedade do objeto, adicionando uma outra camada de segurança à aplicação.
 
@@ -337,7 +342,7 @@ Para fazermos um paralelo com o que vemos no mundo real, temos o encapsulamento 
 - Fornece segurança e facilidade de uso para objetos
 - Exemplo: fazer uma chamada usando um smartphone
 
-### Polimorfismo (Veja mais detalhes em Encapsulamento, mais abaixo)
+###  5.6. <a name='PolimorfismoVejamaisdetalhesemEncapsulamentomaisabaixo'></a>Polimorfismo (Veja mais detalhes em Encapsulamento, mais abaixo)
 
 Na natureza, vemos animais que são capazes de alterar sua forma conforme a necessidade, e é dessa ideia que vem o polimorfismo na orientação a objetos. Como sabemos, os objetos filhos herdam as características e ações de seus “ancestrais”. Entretanto, em alguns casos, é necessário que as ações para um mesmo método seja diferente. Em outras palavras, o polimorfismo consiste na alteração do funcionamento interno de um método herdado de um objeto pai.
 
@@ -349,7 +354,7 @@ Com relação ao polimorfismo, valem algumas observações. Como se trata de um 
 - Com base no contexto de como o método é chamado
 - Uma hierarquia de herança de classes e objetos pode fornecer várias funções com o mesmo nome: mas funcionalidades diferentes
 
-## TIPOS DE C#
+##  6. <a name='TIPOSDEC'></a>TIPOS DE C#
 
 C# é uma linguagem fortemente tipada
 - Toda variável e constante tem um tipo específico
@@ -371,7 +376,7 @@ C# fornece um conjunto padrão de tipos internos
 - String
 - Objeto
 
-## VALUE TYPES (Tipos de Valor) E REFERENCE TYPES (Tipos de Referência) 
+##  7. <a name='VALUETYPESTiposdeValorEREFERENCETYPESTiposdeReferncia'></a>VALUE TYPES (Tipos de Valor) E REFERENCE TYPES (Tipos de Referência) 
 
 O C# categorizou principalmente os tipos de dados em dois tipos: tipos de valor e tipos de referência. Os tipos de valor incluem tipos simples (por exemplo, int, float, bool e char), tipos de enumeração, tipos de estrutura e tipos de valor Nullable. Os tipos de referência incluem tipos de classe, tipos de interface, tipos de delegados e tipos de matriz. 
 
@@ -471,7 +476,7 @@ f.hp = 100; <- altera o valor em d também
 
 As variáveis baseadas em tipos de valor (value types) contêm diretamente o valor. Quando copiamos uma variável para outra, uma cópia do valor é passada; em tipos de referência (reference types), é passada somente uma referência do objeto. Os values types dividem-se em duas categorias principais: estruturas (structs) e enumerações (enum).
 
-## TIPOS DE REFERÊNCIA – reference types
+##  8. <a name='TIPOSDEREFERNCIAreferencetypes'></a>TIPOS DE REFERÊNCIA – reference types
 
 Nas variáveis de tipos de referência (reference types), somente uma referência doobjeto é passada. A seguir, temos os tipos de referências: class, interface, delegate, object, string e Array.
 
@@ -480,7 +485,7 @@ Nas variáveis de tipos de referência (reference types), somente uma referênci
 |object| Tipo base de todos os outros tipos.| ----- | ----- |
 |string  |  Uma sequência de caracteres Unicode | ----- | ----- |
 
-### Tipo object
+###  8.1. <a name='Tipoobject'></a>Tipo object
 
 Todos os tipos são herdados direta ou indiretamente da classe Object. Assim, é possívelconverter qualquer tipo para object. O ato de converter um variável value type para object é chamado de Boxing. E quando um tipo object é convertido para um value type, é chamado de Unboxing. O tipo object é representado pela classe Object no .NET Framework.
 
@@ -488,7 +493,7 @@ Todos os tipos são herdados direta ou indiretamente da classe Object. Assim, é
 object x = 1;
 ```
 
-### Tipo string
+###  8.2. <a name='Tipostring'></a>Tipo string
 
 O tipo string é o mais utilizado, uma vez que todas as variáveis que não contêm númerosquase sempre são declaradas como string. O tipo string é representado por uma sequência de caracteres Unicode. Uma string deve estar cercada por aspas duplas (""):
 
@@ -532,7 +537,7 @@ string aspas = @"""abc"" teste";
 
 A linha anterior retorna: "abc" teste.
 
-## TIPOS DE VALOR – value types
+##  9. <a name='TIPOSDEVALORvaluetypes'></a>TIPOS DE VALOR – value types
 
 As estruturas – struct são divididas em tipos numéricos (tipos integrais, ponto flutuante e decimal), bool e estruturas personalizadas criadas pelos programadores.O C# inclui alguns tipos de valor predefinidos. A tabela a seguir lista os tipos de dados predefinidos:
 
@@ -589,7 +594,7 @@ if (x.HasValue)Console.WriteLine(x.Value);
 else Console.WriteLine("Valor nulo.");
 ```
 
-### Tipo decimal
+###  9.1. <a name='Tipodecimal'></a>Tipo decimal
 
 O tipo decimal é de alta precisão. Ideal para cálculos financeiros e monetários, é umtipo de dados de 128 bits que pode representar valores de aproximadamente:
 
@@ -606,7 +611,7 @@ decimal x = 102.89m;
 
 Sem o sufixo m ou M, a variável será tratada como se fosse do tipo double. Um erro égerado em tempo de compilação.
 
-### BigInteger e Complex
+###  9.2. <a name='BigIntegereComplex'></a>BigInteger e Complex
 
 O .NET Framework 4.0 inclui dois novos tipos: BigInteger e Complex, sendo que ambos fazem parte do namespace System.Numerics e não contêm intervalos fixos, ou seja, não têm limites predefinidos como um inteiro tradicional.Para utilizar um tipo BigInteger ou Complex, é preciso adicionar uma referência a namespace System.Numerics. 
 
@@ -654,7 +659,7 @@ O tipo Complex suporta operações aritméticas e trigonométricas, bastante út
 
 
 
-### Tipo char
+###  9.3. <a name='Tipochar'></a>Tipo char
 
 Representa um único caractere Unicode de 16 bits. É utilizado para representar a maioria das linguagens no mundo. Assim, podemos criar variáveis do tipo char e adicionar caracteres:
 
@@ -692,7 +697,7 @@ Combinações de caracteres que consistem de uma barra invertida (\) seguida de 
 |\t  |  Tabulação horizontal | 
 |\v  |  Tabulação vertical | 	
 	
-### Tipo bool
+###  9.4. <a name='Tipobool'></a>Tipo bool
 
 Representa  um  valor  verdadeiro  ou  falso.  É  usado  com  variáveis  ou  métodos  que retornam o valor true ou false. O valor-padrão do tipo bool é false:
 
@@ -701,7 +706,7 @@ bool x = true;
 bool b = false;
 ```
 
-## ENUM  - Enumerações
+##  10. <a name='ENUM-Enumeraes'></a>ENUM  - Enumerações
 
 As enumerações permitem criar um tipo distinto, formado por um conjunto de cons-tantes nomeadas. A seguir, temos sua forma mais simples:
 
@@ -761,7 +766,7 @@ foreach (int values in Enum.GetValues(typeof(Dias)))
 }
 ```
 
-## STRUCTS
+##  11. <a name='STRUCTS'></a>STRUCTS
 
 Uma estrutura é muito semelhante a uma classe. Parece e age como uma classe e compartilham muitas funcionalidades de classes como campos, propriedades, métodos e eventos
 Como as estruturas são diferentes das classes
@@ -809,7 +814,7 @@ public struct Mark
 
 ```
 
-## GENERIC - Tipos genéricos
+##  12. <a name='GENERIC-Tiposgenricos'></a>GENERIC - Tipos genéricos
 
 Tipos Genéricos fornecem a solução para uma limitação nas versões anteriores do Common Language Runtime e da linguagem C#. Os Tipos Genéricos foram adicionados à versão 2.0 da linguagem C#, tendo como ideia básica, permitir que os tipos (Número inteiro, String e tipos definidos pelo usuário) seja um parâmetro para métodos, classes e interfaces. 
 - Introduzido no C# versão 2.0
@@ -826,7 +831,7 @@ Vantagens dos genéricos
 - **Podemos usar o Generic com classes, interfaces, eventos e delegados**.
 - **Podemos colocar restrições na classe genérica**, para que o cliente possa usar apenas os tipos selecionados.
 
-### Generic Nullables
+###  12.1. <a name='GenericNullables'></a>Generic Nullables
 
 Uma área do .NET Framework na qual você pode ver o uso de genéricos está no suporte para Nullables. Um tipo de referência pode ter um valor real nulo, o que significa que não tem valor. Um tipo de valor não pode ter um valor nulo, no entanto. Por exemplo, como você expressaria que algum valor booleano é verdadeiro, falso ou desconhecido? Um booleano comum pode ser verdadeiro ou falso.
 
@@ -866,7 +871,7 @@ public void MyGenericMethod<T>()
 
 ```
 
-### Compreendendo genérico versus não genérico
+###  12.2. <a name='Compreendendogenricoversusnogenrico'></a>Compreendendo genérico versus não genérico
 
 A maioria dos tipos de coleção possui uma versão genérica e uma não genérica. Ao trabalhar com objetos de um tipo específico (ou tipo base), use a coleção genérica. Isso melhorará a segurança e o desempenho do tipo, porque não há necessidade de casting.
 
@@ -967,7 +972,7 @@ class Program
 }
 ```	
 			
-### Generic Type/Class
+###  12.3. <a name='GenericTypeClass'></a>Generic Type/Class
 
 A definição de tipos genéricos é feita através do uso de um parâmetro de tipo genérico entre colchetes angulares, <T>.T é apenas a representação padrão para tipos genéricos usada na maioria da documentação relativa aos genéricos. Você pode usar a letra de sua própria escolha. Um exemplo de uma classe genérica a seguir:
 
@@ -1027,7 +1032,7 @@ class Program
 
 Embora uma classe seja demonstrada aqui chamada GFG<T>, você deve examinar o namespace System.Collection.Generic para determinar se o .NET Framework já contém uma classe genérica. Sempre reutilize o código existente sempre que possível. Seus tipos genéricos agem exatamente como outros tipos de referência e podem incluir construtores, variáveis de membro e métodos. Os métodos, incluindo o construtor, também podem incluir parâmetros de tipo.
 
-### Métodos Genéricos
+###  12.4. <a name='MtodosGenricos'></a>Métodos Genéricos
 
 Métodos genéricos também serão declarados com parâmetros de tipo. Isso significa que, como a assinatura da classe, a assinatura do método usará um espaço reservado para o tipo que será passado para o método. Da mesma maneira que as classes genéricas são seguras para o tipo e não exigem boxe/unboxing ou conversão explícita, os métodos genéricos também compartilham essa mesma característica. Um dos exemplos mais simples que existem no MSDN e em vários outros exemplos de documentação está usando um método de troca (Swap). A troca é uma função comumente usada em algoritmos de ordenação simples. Um exemplo de método de troca genérico a seguir:
 
@@ -1073,7 +1078,7 @@ int FromMultiple = methods.ReturnFromMultipleGenericMethodArgs<string, int>("Exa
 Console.WriteLine(FromMultiple); //0
 ```
 
-### Restrições Generic
+###  12.5. <a name='RestriesGeneric'></a>Restrições Generic
 
 O C# permite adicionar uma cláusula where simples. A cláusula where em uma definição genérica especifica restrições sobre os tipos que são usados como argumentos para parâmetros de tipo em um tipo genérico, método, delegado ou função local. As restrições podem especificar interfaces, classes básicas ou exigir que um tipo genérico seja um tipo de referência, valor ou não gerenciado. Eles declaram capacidades que o argumento do tipo deve ter. 
 
@@ -1084,7 +1089,7 @@ public void MyGenericMethod2<T>(T parameter) where T : class { /*....*/ }
 
 No primeiro, você pode chamá-lo com um tipo não ref, por exemplo. MyGenericMethod<int> (10). No segundo método, o T só pode aceitar tipo de referência(classe) e não pode ser um tipo de estrutura. No momento da instanciação da classe genérica, se o cliente fornecer parâmetro de tipo inválido, a compilação causará um erro.
 
-Na Tabela abaixo, você pode ver as diferentes restrições que pode usar. Eles diferem apenas no tempo de compilação, pois o compilador verifica se T é do tipo ref ou não.
+Na Tabela abaixo, você pode ver as diferentes restrições que pode usar. Eles diferem apenas no tempo de compilaç������o, pois o compilador verifica se T é do tipo ref ou não.
 
 | Restrição | Descrição | 
 |:----------|------|
@@ -1228,7 +1233,7 @@ NodeListMult<Customer, Customer> employeeNodescust = new NodeListMult<Customer, 
 
 ```
 
-## TIPOS ESPECIAIS EM C#
+##  13. <a name='TIPOSESPECIAISEMC'></a>TIPOS ESPECIAIS EM C#
 
 O C# fornece tipos especiais que são açúcar sintático para os usuários. Esses tipos ajudam os usuários a maximizar suaprodutividade escrevendo código auxiliar dentro deles. Esses tipos especiais estão listados abaixo.
 - **System.Object type**	
@@ -1237,7 +1242,7 @@ O C# fornece tipos especiais que são açúcar sintático para os usuários. Ess
 - **Nullable type**	
 - **Static type**
 
-### Tipo System.Object 
+###  13.1. <a name='TipoSystem.Object'></a>Tipo System.Object 
 
 Todos os tipos de valor e referência são derivados do tipo system.object. No .NET, o objeto é a base de toda a hierarquia de tipos. A figura abaixo mostra a hierarquia de tipos de system.object.
  <p align="center">
@@ -1257,7 +1262,7 @@ Todo tipo no .NET herda métodos do tipo system.object, que eles podem substitui
 - GetHashCode: use para obter o valor do hash do objeto no HashTable.
 - ToString: use para obter as informações do objeto em forma de texto.
 
-### Tipo anônimo
+###  13.2. <a name='Tipoannimo'></a>Tipo anônimo
 
 Tipos que não têm nomes são chamados tipos anônimos. Eles são usados para agrupar dados em propriedade read-only. Diferentemente da classe, os tipos anônimos não têm um blueprint para definir os tipos de propriedade. Portanto, cada propriedade deve ter um dado para determinar seu tipo de propriedade.
 
@@ -1279,7 +1284,7 @@ Console.WriteLine("Age = {0}", person.Age);// 22
 - Tipo anônimo não pode ser usado como parâmetro de método que retona um tipo
 - O tipo anônimo é útil para armazenar um resultado de consulta em uma coleção.
 
-###  Tipo Dinâmico
+###  13.3. <a name='TipoDinmico'></a> Tipo Dinâmico
 
 O tipo dinâmico é usado para armazenar e manipular quaisquer dados cuja definição de tipos e erros de operação sejam determinados em tempo de execução. Ignora verificações em tempo de compilação. Portanto, é fácil acessar APIs COM e DOM com tipo dinâmico. É definido usando uma palavra-chave dinâmica.
 
@@ -1308,7 +1313,7 @@ Console.WriteLine(tipo_dinamico.GetType()); // System.Double[]
 - O tipo dinâmico pode ser usado para campo, propriedade, indexador, parâmetro de método e tipo de retorno.
 - Exceção é lançado no tempo de execução se o tipo de dados ou o nome do membro não for compatível
 
-### Tipo Nullable
+###  13.4. <a name='TipoNullable'></a>Tipo Nullable
 
 Normalmente, o tipo de valor não pode ser atribuído com valor nulo. Mas com o tipo Nullable, o tipo de valor pode ser atribuído com valor nulo. O tipo de valor pode se tornar anulável usando "?".
 
@@ -1382,7 +1387,7 @@ Pontos importantes
 - A classe Nullable estática é uma classe auxiliar para comparar tipos anuláveis.
 - O tipo de valor é boxed sempre que se tornar anulável.
 
-### Tipo Estático
+###  13.5. <a name='TipoEsttico'></a>Tipo Estático
 
 Diferentemente das classes normais, as classes estáticas não pode ser instanciado. Elas são úteis para definir métodos estáticos auxiliares. A classe estática não possui nenhum membro da instância. Todos membros devem ser estáticos na classe estática. Portanto, membros de classes estáticas podem acesso usando o próprio nome da classe. A classe estática é definida escrevendo uma palavra-chave estática antes da definição da classe.
 
@@ -1414,10 +1419,10 @@ Console.WriteLine(Helper.age); // 22
 - Tipos estáticos não podem ser instanciados.
 - Tipos estáticos têm apenas membros estáticos.
 
-## Consumir tipos 
+##  14. <a name='Consumirtipos'></a>Consumir tipos 
 - **Box ou unbox para converter entre tipos de valor; tipos cast; converter tipos; lidar com tipos dinâmicos; garantir a interoperabilidade com código que acesse APIs COM** 
 
-### BOXING E UNBOXING
+###  14.1. <a name='BOXINGEUNBOXING'></a>BOXING E UNBOXING
 
 O .NET Framework possui duas grandes divisões em seus tipos de dados, os Value Types (Tipos por Valor) e os Reference Types (Tipos por Referência). Os Value Types são armazenados na stack e os Reference Types são armazenados na heap.
 
@@ -1434,13 +1439,13 @@ int i = 42;
 object o = i;
 int x = (int)o;
 ```
-### Boxing
+###  14.2. <a name='Boxing'></a>Boxing
 
 Boxing é um procedimento de conversão de um tipo de valor para um tipo de objeto. Aqui, o tipo de valor é armazenado na pilha e o tipo de objeto é armazenado na memória heap. Essa conversão do tipo de valor para o tipo de objeto é uma conversão implícita. Você pode atribuir diretamente um valor a um objeto e o C# manipulará a conversão restante. 
 
 Boxing consome memória extra junto com o tempo extra. A razão é que um novo objeto, que se referirá ao tipo de valor, deve alocar o espaço de memória no heap. Em seguida, o valor do tipo de valor armazenado na pilha será transferido para o tipo de objeto, no local da memória de heap.
 
-### Unboxing
+###  14.3. <a name='Unboxing'></a>Unboxing
 
 Unboxing é uma conversão do tipo de objeto para o tipo de valor. Em Unboxing, o valor do tipo de objeto em caixa armazenado no heap é transferido para o tipo de valor armazenado na pilha. Ao contrário do boxe, o Unboxing tem que ser feito explicitamente. O tipo de objeto é explicitamente convertido para o tipo de valor e o tipo de valor deve ser o mesmo valor ao qual o tipo de objeto está se referindo.
 
@@ -1492,7 +1497,7 @@ IFormattable x = 3;
 
 Existem algumas implicações de desempenho em cada operação de caixa e unbox. Ao usar as coleções não genéricas para armazenar um tipo de valor, você tem muitas dessas operações. As operações de boxe e unboxing podem prejudicar o desempenho; no entanto, agora que você possui suporte genérico no .NET Framework, isso é um problema menor, pois você pode armazenar tipos de valor em uma coleção sem encaixotá-los.
 
-### CASTING E CONVERT
+###  14.4. <a name='CASTINGECONVERT'></a>CASTING E CONVERT
 
 As variáveis C# tem tipagem estática, o que significa que o seu tipo não pode ser mudado, garantindo que sempre está sendo usado um tipo que é esperado em todas as situações.
 
@@ -1500,7 +1505,7 @@ A verificação do tipo é feita no código fonte pelo processo de compilação 
 
 O compilador fornece garantias que alguns problemas não poderão ocorrer após o programa ser compilado, exemplo disso é se for declarado uma variável inteira ela não poderá receber um número fracionário, desta forma, erros são detectados antes do programa ser executado.
 
-### Casting
+###  14.5. <a name='Casting'></a>Casting
 
 Porém, existem muitos casos em que uma variável de um tipo específico precisa armazenar dados de um tipo diferente. Casting e Converting são os processos fornecidos para alterar o tipo de dados. Existem dois tipos principais de conversões de tipo em C#:
 - **Implícito**: Essas conversões ocorrem automaticamente porque não há risco de perda de dados (do tipo maior para o menor). Por exemplo, uma variável maior do tipo long (8 bytes inteiros) pode armazenar qualquer valor que um int (4 bytes) possa armazenar
@@ -1567,7 +1572,7 @@ if (persons is Employee[])
 // Treat them as Employees. ...
 }
 
-### Convertendo valores
+###  14.6. <a name='Convertendovalores'></a>Convertendo valores
 
 A conversão permite que um programa converta um valor de um tipo para outro tipo compatível, mas às vezes você pode converter um valor de um tipo para um tipo incompatível. Por exemplo, convém converter o valor da sequência 10 para o valor int 10 ou converter o valor da sequência True no valor booleano true. Em casos como esses, a conversão não funcionará. Para converter um valor de um tipo para um tipo incompatível, você deve usar algum tipo de classe auxiliar. O .NET Framework fornece três métodos principais para esses tipos de conversões:
 - Métodos Parsing
@@ -1576,7 +1581,7 @@ A conversão permite que um programa converta um valor de um tipo para outro tip
 
 Para conversão entre tipos compatíveis, você pode usar o System.Convert e os métodos Parse ou TryParse em vários tipos.Para converterentre tipos não compatíveis, você pode usar System.BitConverter. 
 
-### Métodos Parsing (veja mais detalhes no Tópico 4-Depurar)
+###  14.7. <a name='MtodosParsingvejamaisdetalhesnoTpico4-Depurar'></a>Métodos Parsing (veja mais detalhes no Tópico 4-Depurar)
 
 Cada um dos tipos de dados C# primitivos (int, bool, doubl, etc) possui um método Parse que converte uma representação de seqüência de caracteres de um valor nesse tipo de dados. Por exemplo, bool.Parse usa como argumento uma string que representa um valor booleano como true e retorna o valor correspondentevalor bool true.Estes métodos Parse lançam exceções se suas entradas estiverem em um formato não reconhecido. Por exemplo, a instrução bool.Parse("yes") lança uma FormatException porque esse método entende apenas os valores true e false.
 
@@ -1626,7 +1631,7 @@ Como alternativa, você pode transmitir ao método o estilo composto Currency, c
 decimal amount = decimal.Parse("$123,456.78", NumberStyles.AllowCurrencySymbol);
 ```
 
-### System.Convert(veja mais detalhes no arquivo 4-Depurar)
+###  14.8. <a name='System.Convertvejamaisdetalhesnoarquivo4-Depurar'></a>System.Convert(veja mais detalhes no arquivo 4-Depurar)
 
 A classe System.Convert fornece mais de 300 métodos (incluindo versões sobrecarregadas) para converter um tipo de dados em outro. Por exemplo, o método ToInt32 converte um valor em um número inteiro de 32 bits (um int). Diferentes versões sobrecarregadas dos métodos usam parâmetros de diferentes tipos, comobools, bytes, DateTimes, duplas, seqüências de caracteres e assim por diante
 - Convert fornece funcionalidade semelhante, mas fica um pouco mais complexo
@@ -1661,7 +1666,7 @@ x = (int)y;
 xx = Convert.ToInt32(yy);
 ```
 
-### Conversões definidas pelo usuário
+###  14.9. <a name='Conversesdefinidaspelousurio'></a>Conversões definidas pelo usuário
 
 O C# permite que os usuários forneçam a definição de conversão para seu tipo personalizado. Sua definição é semelhante à definição de sobrecarga do operador. A conversão definida pelo usuário é de dois tipos:
 - **Implícita**: A conversão implícita ocorre automaticamente, um método estático especial é definido com uma palavra-chave implícita e de operador dentro da definição de tipo.
@@ -1746,7 +1751,7 @@ Console.WriteLine(truncatedAmount); //42
 
 Adicionar esses tipos de conversão pode realmente melhorar a usabilidade do seu tipo. Como você puder veja, o operador implícito e explícito deve ser declarado como um método estático público em seu classe. Você precisa especificar o tipo de retorno (o tipo para o qual está fazendo a conversão) e o tipo para o qual estátransmissão de (uma instância da sua classe).
 
-### System.BitConverter
+###  14.10. <a name='System.BitConverter'></a>System.BitConverter
 
 A classe System.BitConverter fornece métodos para converter valores de e para matrizes de bytes. O método GetBytes retorna uma matriz de bytes que representa o valor que você passa para ele. Por exemplo, se você passar um int (que ocupa 4 bytes de memória) no método, ele retornará uma matriz de 4 bytes que representa o valor.A classe System.BitConverter também fornece métodos como ToInt32 e ToSingle para converter byte os valores armazenados nas matrizes retornam a tipos de dados específicos. Por exemplo, suponha que uma função API retorne dois valores de 16 bits compactados nas metades esquerda e direita de um número inteiro de 32 bits. Um inteiro assinado de 16 bits, que pode conter um valor entre -32.768 e 32.767. Você pode usar o seguinte código para descompactar os dois valores:
 
@@ -1804,13 +1809,13 @@ A classe BitConverter inclui métodos estáticos para converter cada um dos tipo
 |UInt64  | GetBytes(UInt64) | ToUInt64 |
 
 
-### Garantindo a interoperabilidade com código não gerenciado
+###  14.11. <a name='Garantindoainteroperabilidadecomcdigonogerenciado'></a>Garantindo a interoperabilidade com código não gerenciado
 
 A interoperabilidade permite que um programa C# use classes fornecidas por código não gerenciado que não foi gravado sob o controle do Common Language Runtime (CLR), o ambiente de tempo de execução que executa os programas C#. Os componentes ActiveX e a API do Win32 são exemplos de código não gerenciado que você pode chamar de um programa C#. As duas técnicas mais comuns para permitir que programas gerenciados usem código não gerenciado são:
 - Chamada de plataforma (P/invoke)
 - Tipo dinâmicos e Interoperabilidade COM 
 
-### Plataforma P/invoke
+###  14.12. <a name='PlataformaPinvoke'></a>Plataforma P/invoke
 
 Para usar P/invoke para acessar um recurso não gerenciado, como uma chamada de API, um programa inclui primeiro um atributo DllImport para definir os métodos não gerenciados que serão usados pelo programa gerenciado. O atributo DllImport faz parte do namespace System.Runtime.InteropServices, e utiliza parâmetros que informam o programa gerenciado sobre um método não gerenciado. Os parâmetros indicam coisas como a DLL que contém o método, o conjunto de caracteres usado pelo método (Unicode ou ANSI) e o ponto de entrada na DLL usada pelo método. (Se você omitir isso, o padrão é o nome do método.)
 
@@ -1872,7 +1877,7 @@ Console.WriteLine(shortName); // C:\Users\RICARDO\DOCUME~1
 
 ```
 
-### Tipos Dinâmicos e Interoperabilidade COM
+###  14.13. <a name='TiposDinmicoseInteroperabilidadeCOM'></a>Tipos Dinâmicos e Interoperabilidade COM
 
 Os atributos DllImport e MarshalAs descritos na seção anterior permitem que você diga ao programa onde encontrar um método não gerenciado e que tipos de dados ele usa para parâmetros e um tipo de retorno. Isso permite que o programa chame métodos não gerenciados por meio da P/invoke.
 
@@ -1966,7 +1971,7 @@ Este código inicializa uma matriz de números inteiros. O código comentado ten
 
 A próxima instrução lança corretamente o objeto em um int[] para que ele funcione. Em seguida, o código armazena um novo valor inteiro na matriz. A declaração final tenta salvar uma string no array4 [7]. No tempo de design e compilação, o Visual Studio não tenta validar essa instrução porque o array4 foi declarado dinâmico. No entanto, em tempo de execução, isso falha porque o array4 é realmente um int[] e não pode conter uma string. 
 
-### DynamicObject e ExpandoObject
+###  14.14. <a name='DynamicObjecteExpandoObject'></a>DynamicObject e ExpandoObject
 
 O .NET Framework oferece duas classes especiais ao trabalhar com tipos dinâmicos: 
 1.	**DynamicObject**: é o mais flexível. Ao herdar do DynamicObject, você pode substituir membros que permitem substituir operações como obter ou definir um membro, chamar um método ou realizar conversões. Usando DynamicObject, você pode criar objetos verdadeiramente dinâmicos e ter controle total sobre como eles operam em tempo de execução. 
@@ -2007,7 +2012,7 @@ A palavra-chave dinâmica deve ser usada com cuidado. Ele oferece uma grande fle
 - O .NET Framework oferece vários métodos auxiliares para converter tipos.
 - A palavra-chave dinâmica pode ser usada para facilitar a digitação estática de C# e melhorar a interoperabilidade com outras linguagens.
 
-## Aplicar encapsulamento 
+##  15. <a name='Aplicarencapsulamento'></a>Aplicar encapsulamento 
 - **Aplicar encapsulamento usando propriedades; forçar encapsulamento usando assessores, incluindo público, privado, protegido e interno; forçar encapsulamento usando implementação explícita de interface, construtores, métodos, classes, métodos de extensão, parâmetros opcionais e nomeados e propriedades indexadas; criar métodos sobrecarregados (overload) e substituídos (override)**
 
 O encapsulamento é um dos pilares do desenvolvimento orientado a objetos, que diz que, quando dados (atributos) e métodos (comportamentos) são definidos em uma única entidade. Também se refere a um princípio de design orientado a objetos chamado Data Hiding, que que restringe os elementos privados de outros objetos dentro de um sistema orientado a objetos que não são necessários para o usuário. Quando você quiser algo, peça a outro objeto para executar esta ação. A única coisa que você precisa saber é a interface externa. A implementação está oculta e você não precisa entender como ela funciona, desde que esteja em conformidade com a interface. 
@@ -2021,9 +2026,9 @@ O encapsulamento é implementado de duas maneiras:
 1.	**Proteção de Dados**
 2.	**Especificadores de acesso**
 
-### PROTEÇÃO DE DADOS
+###  15.1. <a name='PROTEODEDADOS'></a>PROTEÇÃO DE DADOS
 
-### Propriedades e Campos
+###  15.2. <a name='PropriedadeseCampos'></a>Propriedades e Campos
 
 Os campos servem para armazenar os dados que descrevem as características de suas classes. Os campos são declarados como variáveis dentro da classe e podem ser de qualquer tipo, incluindo tipos de valor e referência.
 
@@ -2097,7 +2102,7 @@ class Student_Auto
 
 Podemos transformar uma propriedade Full quanto a Auto em somente leitura de duas maneiras. Remova o bloco set{} da definição da propriedade completa ou marque o bloco set com um especificador de acesso privado. Uma propriedade somente leitura é usada para retornar o valor de um campo e um usuário não pode definir seu valor de fora da classe.
 
-### Indexadores
+###  15.3. <a name='Indexadores'></a>Indexadores
 
 Os indexadores são usados para encapsular o valor de uma matriz. Ele se comporta e funciona como propriedade. Ele também usa especificadores de acesso, que oferecem melhor controle para ler, gravar ou manipular o valor de uma matriz. Ele cria uma sandbox sobre uma matriz, que a protege de:
 1.	Salvar dados falsos em uma matriz;
@@ -2173,7 +2178,7 @@ Aqui estão alguns pontos-chave a serem lembrados para propriedades indexadas:
 - Eles podem conter métodos get e set, assim como outras propriedades
 Os dados podem ser validados quando configurados ou obtidos usando instruções if-else. Por exemplo, podemos verificar se um valor é maior que 0; então pode ser definido na memória. Da mesma forma, podemos verificar se o valor do índice deve ser menor que o comprimento de sua matriz e maior ou igual a 0.
 
-### ESPECIFICADORES/MODIFICADORES
+###  15.4. <a name='ESPECIFICADORESMODIFICADORES'></a>ESPECIFICADORES/MODIFICADORES
 
 Antes de criar classes, você deve entender o uso de modificadores em C#. Modificadores são usados na declaração de tipos e nos membros de dados dos seus tipos de referência. A Tabela abaixo lista os modificadores disponíveis em C# junto com uma descrição do que os modificadores fazem.
 
@@ -2195,7 +2200,7 @@ Antes de criar classes, você deve entender o uso de modificadores em C#. Modifi
 | volatile  | 	Quando esse modificador é aplicado a um campo, ele pode ser modificado por outros componentes que não o seu código. Exemplos podem ser o sistema operacional. | 
 | base  |  chamada de dentro de uma classe derivada de uma propriedade, indexador ou evento da classe base. | 
 
-### Modificador de acesso
+###  15.5. <a name='Modificadordeacesso'></a>Modificador de acesso
 
 Uma das principais funções modificadores é definir o nível de acessibilidade de um tipo (classe, estrutura, enum) e todos os membros e métodos de dados definidos em um assembly ou em outros assemblies. Em C#, temos cinco tipos de modificadores de acesso. Cada modificador de acesso define um nível de acessibilidade exclusivo. Esses especificadores de acesso são:
 
@@ -2228,7 +2233,7 @@ class Access_Publico
 Access_Publico publico = new Access_Publico();
 publico.Method(); // Método Público
 ```
-### Private 
+###  15.6. <a name='Private'></a>Private 
 
 Membros definidos com especificadores de acesso privado são acessíveis apenas dentro da classe e não podem ser acessados de fora da classe. Use métodos públicos para acessar um membro privado no mundo exterior.
 
@@ -2253,7 +2258,7 @@ int age = privado.GetAge();
 Console.WriteLine("Private age = {0}", age); // Private age = 10
 ```
 
-### Protected 
+###  15.7. <a name='Protected'></a>Protected 
 
 Membros definidos com especificadores de acesso protegido podem ser acessados dentro da classe e também dentro de suas classes filho. Eles não podem ser acessíveis fora da classe. Base é uma palavra-chave usada para acessar membros definidos como especificadores de acesso público/protegido em umparent/classe base.
 
@@ -2276,7 +2281,7 @@ Child filho = new Child();
 filho.Display(); // Protect Age is = 0
 ```
 
-### Internal 
+###  15.8. <a name='Internal'></a>Internal 
 
 Dentro da montagem do projeto, os membros definidos com especificadores de acesso interno podem ser acessados dentro e fora da classe. Mas eles não são acessíveis a nenhuma classe definida fora da montagem do projeto.Em C#, as classes por padrão são internas, o que significa que nenhum assembly externo pode acessar as classes padrão, eles só poderão ser acessíveis a outros assemblies se as classes estiverem marcadas com especificadores de acesso público.
 
@@ -2291,7 +2296,7 @@ int age_int = access.age;
 Console.WriteLine("Internal age = {0}", age_int); // Internal age = 20
 ```
 
-### Protected internal 
+###  15.9. <a name='Protectedinternal'></a>Protected internal 
 
 Protegido interno é uma união de comportamento interno e protegido de especificadores de acesso, que diz que, dentro da montagem do projeto, os membros definidos com especificadores de acesso protegido interno podem ser acessados como bem como fora da classe e também para as classes filho. Mas eles não são acessíveis a qualquer classe definida fora do escopo de montagem do projeto.Membros protegidos internos não são acessíveis apenas às classes filho, mas também são acessíveis a outras classes da montagem do mesmo projeto.
 
@@ -2314,7 +2319,7 @@ int idade = pessoa.idade;
 Console.WriteLine("Protect Internar Idade = {0}", idade); // Protect Internar Idade = 30
 ```
 
-## MÉTODOS
+##  16. <a name='MTODOS'></a>MÉTODOS
 
 Métodos são os componentes de um aplicativo que permitem dividir os requisitos de computação do seu aplicativo em partes menores de funcionalidade. As boas práticas de programação determinam que você crie métodos para executar partes discretas da funcionalidade em seu código e que o método execute apenas o necessário para alcançar o resultado desejado. Alguns argumentam que a codificação dessa maneira resulta em um código que consome mais recursos devido à necessidade do sistema operacional manter indicadores e instruções de instruções para todas as chamadas de função, mas facilita muito a leitura e a manutenção do código. Se seu programa está gerando erros, é muito mais fácil rastrear o método que fornece a funcionalidade incorreta e depurar esse pequeno pedaço de código.Em essência, ummétodo é uma construção de código que contém um nome, uma assinatura, um bloco de instrução que inclui uma instrução ou conjunto de instruções e uma declaração de retorno opcional. 
 - Um programa faz com que as instruções sejam executadas chamando o método e especificando quaisquer argumentos de método necessários
@@ -2323,7 +2328,7 @@ Métodos são os componentes de um aplicativo que permitem dividir os requisitos
 
 Os métodos têm algumas características que você deve entender
 
-### Tipo de retorno
+###  16.1. <a name='Tipoderetorno'></a>Tipo de retorno
 - Métodos podem retornar um valor para o código de chamada
 - Às vezes, chamado de função quando retorna um valor
 - Se o tipo de retorno não for void; o método retornará um valor
@@ -2333,7 +2338,7 @@ Os métodos têm algumas características que você deve entender
   <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Criar_usar_tipos/master/.github/Tpretorno.png" alt="Image" width="100%" />
 </p>
 
-### Parâmetros
+###  16.2. <a name='Parmetros'></a>Parâmetros
 - Especifica o nome e o tipo de dados dos valores que devem ser fornecidos quando o método é chamado. Por padrão, todos os parâmetros listados são necessários ao chamar o método
 - Os valores passados para os parâmetros do método são chamados de argumentos. Assim, as palavras 'parâmetros' e 'argumentos' são frequentemente usadas de forma intercambiável
 - Os argumentos devem ser compatíveis com o tipo de dados do parâmetro
@@ -2344,7 +2349,7 @@ Os métodos têm algumas características que você deve entender
   <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Criar_usar_tipos/master/.github/Parametros_op.png" alt="Image" width="500px" />
 </p>
 
-### Assinatura
+###  16.3. <a name='Assinatura'></a>Assinatura
 - Refere-se à estrutura do método
 - Para sobrecarga(overloading), a assinatura inclui o nome do método e os tipos de parâmetro
 - Para delegados(delegates), a assinatura inclui o tipo de retorno e os tipos de parâmetro
@@ -2352,7 +2357,7 @@ Os métodos têm algumas características que você deve entender
   <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Criar_usar_tipos/master/.github/Assinatura.png" alt="Image" width="500px" />
 </p>
 
-### Static
+###  16.4. <a name='Static'></a>Static
 O modificador estático altera o comportamento dos tipos e membros de C#. Uma classe não estática é usada para criar vários objetos usando a palavra-chave 'new' com base no tipo não estático. 
 - Classe ou membro estático não pode ser acessado por meio de uma instância
 - Classes e membros podem ser marcados como estáticos
@@ -2362,7 +2367,7 @@ O modificador estático altera o comportamento dos tipos e membros de C#. Uma cl
   <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Criar_usar_tipos/master/.github/Mod_static.png" alt="Image" width="100%" />
 </p>
 
-## CONSTRUTORES
+##  17. <a name='CONSTRUTORES'></a>CONSTRUTORES
 
 Um método que é executado automaticamente toda vez que um objeto é instanciado da classe. Se você não fornecer seu próprio construtor, o C# criará um construtor padrão. O construtor padrão define os valores de cada variável de membro como seu valor padrão. 
 
@@ -2379,7 +2384,7 @@ O construtor leva o mesmo nome que a classe. Dentro dos colchetes, as declaraç�
     - **Particular (Private)**>> Impede que outras classes criem instâncias dessa classe. Somente classes aninhadas podem criar uma instância dessa classe
     - **Estático (Static)**>> Usado para inicializar qualquer dado estático. O construtor estáticoé chamado apenas uma única vez antes da criação da primeira instância da classe ou da referência a qualquer membro estático
 
-## POLIMORFISMO
+##  18. <a name='POLIMORFISMO'></a>POLIMORFISMO
 
 Polimorfismo é tudo sobre mudança de comportamentos; em outras palavras, são formas diferentes de um objeto. Em C#, o polimorfismo é de dois tipos:
 1.	**Polimorfismo estático (early binding)**; em tempo de compilação (Overloading/Sobrecarga);
@@ -2406,13 +2411,13 @@ Com o override, podemos criar um método em uma classe derivada com a mesma assi
 |O modificador de acesso pode ser qualquer um.  |  O modificador de acesso deve ser público.  |
 |A sobrecarga de método também é chamada de ligação antecipada.  |  A substituição de método também é chamada de ligação tardia. |  
 
-## POLIMORFISMO ESTÁTICO - Overloading/Sobrecarga
+##  19. <a name='POLIMORFISMOESTTICO-OverloadingSobrecarga'></a>POLIMORFISMO ESTÁTICO - Overloading/Sobrecarga
 
 Em C#, o polimorfismo estático pode ser implementado de duas maneiras:
 1.	**Sobrecarga de método**
 2.	**Sobrecarga do Operador**
 
-### Overloading (Sobrecarga)
+###  19.1. <a name='OverloadingSobrecarga'></a>Overloading (Sobrecarga)
 
 Os métodos são definidos pelo modificador, tipo de retorno, nome e número e tipo de argumentos. Mas um método também tem uma assinatura. A assinatura é o que identifica exclusivamente o método de qualquer outro método com o mesmo nome e consiste no nome do método mais o tipo de dados e tipo dos parâmetros no método. Podemos 'sobrecarregar' métodos com base em suas assinaturas exclusivas. Em C#, podemos sobrecarregar um método de duas maneiras:
 1.	**Por tipos de parâmetros**: sobrecarregado definindo diferentes tipos de parâmetros para cada método que compartilham o mesmo nome do método.
@@ -2484,7 +2489,7 @@ Person per3 = new Person(50, "Rua Jacu");
 
 Outro uso comum de métodos sobrecarregados está nos construtores de classes como podemos veracima na classe Person. A sobrecarga fornece a oportunidade de inicializar variáveis de membros seletivamente. Lembre-se, um construtor é apenas um método sem um tipo de retorno. 
 
-### Sobrecarga do operador
+###  19.2. <a name='Sobrecargadooperador'></a>Sobrecarga do operador
 
 Em C#, podemos sobrecarregar a definição de um operador para tipos personalizados (classe, estrutura). Para sobrecarregar a definição de um operador, definimos métodos especiais dentro de um tipo personalizado. Esses métodos ajudam o compilador a distinguir entre diferentes significados de um operador que produz resultados diferentes para um tipo diferente. Geralmente, em C#, podemos sobrecarregar três tipos de operadores:
 1.	Operadores Unários: opera em um único operando (+, -, !, ++, -, true, false). Esses são operadores unários que podem ser sobrecarregados em C#.
@@ -2559,14 +2564,14 @@ elseif (d2 < d1) Console.WriteLine("d2 is less than d1");
 **Explicação**
 if (d1 <d2): quando esse código é executado, o operador <método será executado, o que leva d1 e d2 como seu parâmetro. Retorna true se o valor do medidor de d1 for menor que o valor do medidor de d2.
 
-## POLIMORFISMO DINÂMICO - Overriding/Sobrescrita
+##  20. <a name='POLIMORFISMODINMICO-OverridingSobrescrita'></a>POLIMORFISMO DINÂMICO - Overriding/Sobrescrita
 
 O polimorfismo na programação é sobre mudar o comportamento, enquanto o polimorfismo dinâmico significa mudar o comportamento de um objeto no tempo de execução, substituindo a definição de um método. Também é conhecido como late binding.Uma classe derivada poderá substituir um membro de classe base somente se o membro da classe base tiver sido declarado como virtual ou abstrato. O membro derivado deve usar a palavra-chave override para indicar explicitamente que o método destina-se a participar da invocação virtual.
 Em C#, o método pode ser overridden por duas maneiras:
 1.	**Método Abstrato**
 2.	**Método Virtual**
 
-### Método Abstrato
+###  20.1. <a name='MtodoAbstrato'></a>Método Abstrato
 
 Classes abstratas não podem ser instanciadas. É usado como classe base, onde fornece membros comuns a todas as suas classes derivadas. Ou ela é parcialmente sobrescrita (overridden) ou não é. Também é usado para declarar métodos abstratos (método sem definição) que, quando herdados, devem ser substituídos por suas classes derivadas.Um método abstrato é aquele que declara uma assinatura de método, não é considerado um método real porque não possui implementação.
 
@@ -2598,7 +2603,7 @@ Console.WriteLine(vc_abs.Wheels); //2
 - substituição pública void Run(); substitui a definição do método Run na classe derivada "Bike". Assim, quando o método Run() é chamado, o método sempre derivado será chamado.
 - A classe de veículo não pode ser instanciada, mas pode armazenar referência à sua bicicleta de objeto filho. 
 
-### Método Virtual
+###  20.2. <a name='MtodoVirtual'></a>Método Virtual
 
 Virtual é uma palavra-chave usada com método na classe base para definir um método virtual. Quando uma classe derivada herda de uma classe base, ela ganha todos os métodos, campos, propriedades e eventos da classe base. Método virtual tem uma definição de seu método; sua classe derivada pode:
 - Substituir os membros virtuais na classe base,
@@ -2683,7 +2688,7 @@ bc_dc.DoWork();
 
 Mas observe aqui que, como não foi utilizado o operador new, o campo WorkField foi incrementado em mais uma unidade. 
 
-### Ocultando membros de classe base com novos membros
+###  20.3. <a name='Ocultandomembrosdeclassebasecomnovosmembros'></a>Ocultando membros de classe base com novos membros
 
 Se você quiser que o seu membro derivado tenha o mesmo nome de um membro de uma classe base, mas não quiser que ele participe da invocação virtual, será possível usar a palavra-chave new. A palavra-chave new é colocada antes do tipo de retorno de um membro de classe que está sendo substituído. O código a seguir mostra um exemplo:
 
@@ -2748,7 +2753,7 @@ ndc_four.DoWork();
 //NewDerivedClass valor int new WorkField++ é: 2
 ```
 
-### Impedindo que classes derivadas substituam membros virtuais
+###  20.4. <a name='Impedindoqueclassesderivadassubstituammembrosvirtuais'></a>Impedindo que classes derivadas substituam membros virtuais
 
 Os membros virtuais permanecem virtuais por tempo indeterminado, independentemente de quantas classes foram declaradas entre o membro virtual e a classe que originalmente o declarou. Se a classe BaseClass declara um membro virtual, a classe DerivedClass deriva de BaseClass e a classe ThirdClass eFourthclass Deriva de DerivedClass, a classe ThirdClass/FourthClass herda o membro virtual e tem a opção de substituí-lo, independentemente de a classe DerivedClass ter declarado uma substituição para esse membro. O código a seguir mostra um exemplo, de como a herança multi-níveis pode ficar confusa e com resultados imprevisíveis se nãp possuírem um controle de heranças:
 
@@ -2849,7 +2854,7 @@ public class DerivaSeal_FourthClass : SealedThirdClass
 
 Neste caso, se DoWork é chamado em DerivaSeal_FourthClass usando uma variável do tipo DerivaSeal_FourthClass, o novo DoWork é chamado. Se uma variável do tipo SealedThirdClass, DerivedClass ou BaseClass é usada para acessar uma instância de DerivaSeal_FourthClass, uma chamada de DoWork seguirá as regras de herança virtual, encaminhando as chamadas para a implementação de DoWork na classe SealedThirdClass.
 
-### Acessando membros virtuais da classe base das classes derivadas
+###  20.5. <a name='Acessandomembrosvirtuaisdaclassebasedasclassesderivadas'></a>Acessando membros virtuais da classe base das classes derivadas
 
 A classe derivada que substituiu um método ou propriedade ainda pode acessar o método ou propriedade na classe base usando a palavra-chave base. O código a seguir mostra um exemplo:
 
@@ -2901,7 +2906,7 @@ dc.DoWork();
 
 ```
 
-### Métodos de Extensão (Extension Methods)
+###  20.6. <a name='MtodosdeExtensoExtensionMethods'></a>Métodos de Extensão (Extension Methods)
 
 No .NET 4.0, foi adicionado um novo recurso chamado métodos de extensão. Os métodos de extensão precisam ser declarados em uma classe estática não genérica, não aninhada e permite adicionar novos recursos para um tipo existente. Métodos de extensão são métodos estáticos especiais, pois injetam métodos de adição:
 - Sem criar um novo tipo derivado
@@ -2981,7 +2986,7 @@ O método de extensão não pode ser declarado apenas em uma classe ou estrutura
 
 A Consulta Integrada à Linguagem (LINQ) é um dos melhores exemplos de como você pode usar estetécnica para aprimorar o código existente. Em vez de precisar adicionar todos os operadores LINQ a cada e todas as classes, eles são criados como métodos de extensão nas interfaces básicas de cada coleção tipo. Dessa forma, todas as coleções podem usar repentinamente o LINQ.
 
-### Interface Explicitamente(Ver também, mais a frente, Implementando Interfaces)
+###  20.7. <a name='InterfaceExplicitamenteVertambmmaisafrenteImplementandoInterfaces'></a>Interface Explicitamente(Ver também, mais a frente, Implementando Interfaces)
 
 As interfaces são úteis ao usar o encapsulamento. Mais abaixo, na implementação de hierarquia de classe, há um explicação mais detalhada de como projetar e usar interfaces. Mas com relação ao tópico do encapsulamento, é necessário entender sobre a implementação explícita da interface.
 
