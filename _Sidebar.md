@@ -3,4 +3,7 @@
 - [.NET Framework](.net-framework)
 - [Visual Studio IDE](visual-studio-ide)
     - [Integrated Development Environment (IDE) Available Editions:](integrated-development-environment-(ide)-available-editions:)
-    - [Ultimate, Premium, Professional, Test Professional editions]
+    - [Ultimate, Premium, Professional, Test Professional editions](ultimate,-premium,-professional,-test-professional-editions)
+    - [Express edition](express-edition)
+    - [Community edition](community-edition)
+- [C# Basics](c#-basics)
