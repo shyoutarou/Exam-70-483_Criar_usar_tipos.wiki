@@ -15,7 +15,7 @@
 - [C# Basics](#c-basics)
     - [CARACTERÍSTICAS DE C#](#características-de-c#)
     - [C# foi projetado com base em sete pontos básicos](#c-foi-projetado-com-base-em-sete-pontos-básicos)
-- [CRIAR E USAR TIPOS (25–30%)](#criar-e-usar-tipos-25–30%)
+- [CRIAR E USAR TIPOS](#criar-e-usar-tipos)
 - [Criar tipos](#criar-tipos)
     - [POO - PROGRAMAÇÃO ORIENTADA A OBJETOS](#poo-programação-orientada-a-objetos)
     - [Classes](#classes)
