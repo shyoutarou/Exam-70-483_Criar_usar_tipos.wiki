@@ -1,6 +1,6 @@
 GitHub Pages:
 
-1. [Criar_usar_tipos](https://shyoutarou.github.io/Exam-70-483_Criar_usar_tipos/)
+1. [Criar_usar_tipos](https://github.com/shyoutarou/Exam-70-483_Criar_usar_tipos/wiki/Criar_usar_tipos_part2)
 
 ##  21. <a name='Criareimplementarumahierarquiadeclasse'></a>Criar e implementar uma hierarquia de classe 
 - **Projetar e implementar uma interface; herdar de uma classe base; criar e implementar classes com base nas interfaces IComparable, IEnumerable, IDisposable e IUnknown**
