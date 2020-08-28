@@ -1,5 +1,5 @@
-# 1. [Criar e usar tipos](https://github.com/shyoutarou/Exam-70-483_Criar_usar_tipos/wiki/Criar_usar_tipos)
-- [Course Overview MCSD – Microsoft Certification](#course-overview-mcsd-–-microsoft-certification)
+# [Criar e usar tipos](https://github.com/shyoutarou/Exam-70-483_Criar_usar_tipos/wiki/Criar_usar_tipos)
+1. [Course Overview MCSD – Microsoft Certification](#course-overview-mcsd-–-microsoft-certification)
     	* 1. [Exame 70-483/Curso 20483B](#Exame70-483Curso20483B)
 	* 2. [Criar e usar tipos (25–30%)](#Criareusartipos2530)
 	* 3. [Gerenciar fluxo de programa (25–30%)](#Gerenciarfluxodeprograma2530)
