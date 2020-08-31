@@ -302,7 +302,7 @@ Herança é um princípio de orientação a objetos, que permite que classes com
 
 Oferece a capacidade de estender e modificar o comportamento em um ambiente de fácil manutenção. A classe cujos membros são herdados é chamada classe base e a classe que herdou esses membros é chamada classe derivada.
 
-```bash
+```csharp
 class Parent1
 {
     public string  SurName { get; set; }
@@ -426,7 +426,7 @@ Perceba que o valor da variável fica junto com a própria variável. Variáveis
 Agora, outros tipos de dados ocupam muito mais espaço de memória do que estes tipos leves que são value-types. Por isso, eles não podem ser armazenados diretamente na stack (caso fossem, rapidamente a memória stack seria “estourada”, causando o famoso erro StackOverflowException). Sendo assim, estes dados são armazenados na memória heap. Vamos imaginar que você tenha o seguinte código:
 
 
-```bash
+```csharp
 class Pessoa
 {
     public int Id {get; set;}
@@ -436,7 +436,7 @@ class Pessoa
 
 Quando você cria um objeto dessa classe, este objeto será armazenado na memória heap:
 
-```bash
+```csharp
 Pessoa minhaPessoa = new Pessoa();
 ```
 
@@ -457,7 +457,7 @@ Repare então que é criada uma referência da stack para uma determinada posiç
 Agora, veja outro exemplo de valores de referência na Heap ...
 
 
-```bash
+```csharp
 class Car
 {
      int hp;
@@ -489,7 +489,7 @@ Nas variáveis de tipos de referência (reference types), somente uma referênci
 
 Todos os tipos são herdados direta ou indiretamente da classe Object. Assim, é possívelconverter qualquer tipo para object. O ato de converter um variável value type para object é chamado de Boxing. E quando um tipo object é convertido para um value type, é chamado de Unboxing. O tipo object é representado pela classe Object no .NET Framework.
 
-```bash
+```csharp
 object x = 1;
 ```
 
@@ -497,7 +497,7 @@ object x = 1;
 
 O tipo string é o mais utilizado, uma vez que todas as variáveis que não contêm númerosquase sempre são declaradas como string. O tipo string é representado por uma sequência de caracteres Unicode. Uma string deve estar cercada por aspas duplas (""):
 
-```bash
+```csharp
 string b = "texto aqui";
 char extrai = b[6];
 Console.WriteLine(extrai); //a
@@ -512,26 +512,26 @@ Console.WriteLine(extrai + 2); //99
 
 Um recurso importante é a facilidade de extrair um caractere definido na variável, como ocorre em char extrai = b[6]. O sinal de mais (+) é usado para concatenar uma string mas, devemos ter cuidado ao utilizar este recurso com outros tipos pois podem trazer resultados indesejáveis. Você pode extrair uma letra de uma palavra:
 
-```bash
+```csharp
 char extrai = "Alfredo"[3];  // r
 ```
 
 
 O arroba (@) evita que sequências de escape sejam processadas:
 
-```bash
+```csharp
 @"C:\Livro\Capitulo1\Construtores.cs"
 ```
 
 
 É o mesmo que:
-```bash
+```csharp
 "C:\\Livro\\Capitulo1\\Construtores.cs"
 ```
 
 Evita que aspas sejam interpretadas dentro de uma string cercada por aspas duplas.
 
-```bash
+```csharp
 string aspas = @"""abc"" teste";
 ```
 
@@ -566,7 +566,7 @@ Os tipos de ponto flutuante são: float, double, os quais diferem entre si na fa
 
 Se não atribuirmos um valor ao declarar uma variável, gerará um erro sobre o uso de uma variável não atribuída. Isso evita o uso de um valor que foi armazenado no local da memória antes da criação dessa variável. A atribuição é feita com um valor ou através da palavra-chave new e o alias do tipo, neste caso, essa instrução funcionará bem e imprimirá o valor padrão para esse tipo, que no exemplo abaixo caso é 0 para integer.
 
-```bash
+```csharp
 int myInt; // emite erro na compilação 
 int myNewInt = newint(); // 0
 System.Int32 myInt32 = new System.Int32();// 0
@@ -574,13 +574,13 @@ System.Int32 myInt32 = new System.Int32();// 0
 
 Além do intervalo padrão suportado por cada tipo, podemos acrescentar um valor nulo. Para isso, basta declarar o nome do tipo com um ponto de interrogação.
 
-```bash
+```csharp
 int? x = 10;
 ```
 
 Use o operador ?? para definir um valor padrão, caso o tipo seja nulo. Ou use o método GetValueOrDefault:
 
-```bash
+```csharp
 int d = x ?? 0;
 int? x = 10;
 x.GetValueOrDefault(0);
@@ -588,7 +588,7 @@ x.GetValueOrDefault(0);
 
 A propriedade HasValue verifica se um tipo contém ou não um valor nulo.
 
-```bash
+```csharp
 int? x=5;
 if (x.HasValue)Console.WriteLine(x.Value);
 else Console.WriteLine("Valor nulo.");
@@ -598,14 +598,14 @@ else Console.WriteLine("Valor nulo.");
 
 O tipo decimal é de alta precisão. Ideal para cálculos financeiros e monetários, é umtipo de dados de 128 bits que pode representar valores de aproximadamente:
 
-```bash
+```csharp
 ±1.0 × 10−28 até ±7.9 × 1028
 ```
 
 Com 28 ou 29 dígitos significantes. A precisão é dada em dígitos e não em casas decimais.
 O sufixo m ou M deve ser utilizado para declarar variáveis do tipo decimal.
 
-```bash
+```csharp
 decimal x = 102.89m;
 ```
 
@@ -616,7 +616,7 @@ Sem o sufixo m ou M, a variável será tratada como se fosse do tipo double. Um 
 O .NET Framework 4.0 inclui dois novos tipos: BigInteger e Complex, sendo que ambos fazem parte do namespace System.Numerics e não contêm intervalos fixos, ou seja, não têm limites predefinidos como um inteiro tradicional.Para utilizar um tipo BigInteger ou Complex, é preciso adicionar uma referência a namespace System.Numerics. 
 
 
-```bash
+```csharp
 using System;
 using System.Numerics;
 
@@ -639,7 +639,7 @@ long varLong = 931548458140;
 
 O tipo Complex suporta operações aritméticas e trigonométricas, bastante úteis para aplicações na área de engenharia elétrica e eletrônica.
 
-```bash
+```csharp
  static void Main(string[] args)
 {
     var c1 = new Complex(2, 5);
@@ -663,21 +663,21 @@ O tipo Complex suporta operações aritméticas e trigonométricas, bastante út
 
 Representa um único caractere Unicode de 16 bits. É utilizado para representar a maioria das linguagens no mundo. Assim, podemos criar variáveis do tipo char e adicionar caracteres:
 
-```bash
+```csharp
 char letra = 'A';
 char letra1 = 'H';
 ```
 
 Uma variável char pode conter sequências de escape hexadecimal (prefixo \x) ou uma representação Unicode (prefixo \u):
 
-```bash
+```csharp
 char letra2 = '\x0072';   // Hexadecimal
 char letra3 = '\u0072';   // Unicode
 ```
 
 Podemos transformar, de forma explícita, um integral em um char ou vice-versa.
 
-```bash
+```csharp
 char letra4 = (char)72;   // corresponde a letra H
 int numero = (int)'B';    // inteiro 66
 ```
@@ -701,7 +701,7 @@ Combinações de caracteres que consistem de uma barra invertida (\) seguida de 
 
 Representa  um  valor  verdadeiro  ou  falso.  É  usado  com  variáveis  ou  métodos  que retornam o valor true ou false. O valor-padrão do tipo bool é false:
 
-```bash
+```csharp
 bool x = true;
 bool b = false;
 ```
@@ -710,7 +710,7 @@ bool b = false;
 
 As enumerações permitem criar um tipo distinto, formado por um conjunto de cons-tantes nomeadas. A seguir, temos sua forma mais simples:
 
-```bash
+```csharp
 enum Dias { Domingo, Segunda, Terça, Quarta, Quinta, Sexta, Sábado };
 ```
 
@@ -718,7 +718,7 @@ Os elementos da enumeração são por padrão do tipo int. No entanto, os elemen
 
 Na  enumeração  anterior,  Domingo  é  igual  a  0  (zero),  Segunda  é  igual  a 1, Terça  é igual a 2 etc.Podemos também atribuir valores arbitrários a cada elemento:
 
-```bash
+```csharp
 enum Dias { Domingo = 10, Segunda = 25, Terça = 48, Quarta = 8, Quinta, Sexta, Sábado };
 ```
 
@@ -726,14 +726,14 @@ Os elementos aos quais não atribuímos valores arbitrários são incrementados 
 
 Um tipo integral diferente de int pode ser definido:
 
-```bash
+```csharp
 enum Dias : short { Domingo, Segunda, Terça, Quarta, Quinta, Sexta, Sábado };
 ```
 
 
 Para acessar o valor de cada elemento, é necessário converter, de forma explícita, cada elemento da enumeração para int:
 
-```bash
+```csharp
 int x = (int)Dias.Domingo;
 int y = (int)Dias.Sexta;
 Console.WriteLine(x);  // 0
@@ -744,7 +744,7 @@ Console.ReadKey();
 
 Para acessar o valor de vários elementos ao mesmo tempo, é preciso antes preparar a enumeração. O atributo System.FlagsAttribute deve ser usado na declaração da enumeração. O exemplo completo que segue retorna Segunda, Sexta, Sábado:
 
-```bash
+```csharp
 [Flags] public enum Dias { Segunda = 0x01, Quarta = 0x02, Sexta = 0x04, Sábado = 0x08, }
 
 static void Main(string[] args)
@@ -757,7 +757,7 @@ static void Main(string[] args)
 
 Você aprendeu anteriormente que cada tipo de valor tinha seu próprio tipo de sistema equivalente, como System.Int32 ou System.Byte. O tipo de enumeração não é diferente porque é uma instância do tipo System.Enum, que contém vários métodos que você pode usar com suas próprias enumerações. A seguir está um código de exemplo que mostra alguns dos métodos disponíveis quando você trabalha com suas enumerações
 
-```bash
+```csharp
 string name = Enum.GetName(typeof(Dias), 2);
 Console.WriteLine("The 2th day in the enum is " + name); //The 2th day in the enum is Quarta
 foreach (int values in Enum.GetValues(typeof(Dias)))
@@ -776,7 +776,7 @@ Como as estruturas são diferentes das classes
 - É um tipo de valor, não um tipo de referência (classe)
 
 
-```bash
+```csharp
 class Program
 {
     static void Main(string[] args)
@@ -837,7 +837,7 @@ Uma área do .NET Framework na qual você pode ver o uso de genéricos está no 
 
 É por isso que os Nullables foram adicionados ao C# 2.0. Um Nullable é um wrapper em torno de um tipo de valor com um sinalizador booleano que ele armazena se o Nullable tiver um valor definido. Pense nisso como algo como a seguinte estrutura.
 
-```bash
+```csharp
 [Serializable]
 public struct Nullable<T>where T : struct
 {
@@ -863,7 +863,7 @@ No caso de Nullable<T>, não faria sentido se T pudesse ser um tipo de referênc
 Ao trabalhar com um tipo de referência, o valor padrão é nulo; com um tipo de valor como int, é 0. Mas qual é o valor padrão ao trabalhar com um parâmetro de tipo genérico? Nesse caso, você pode usar a palavra-chave padrão especial (T). Isso fornece o valor padrão para o tipo específico de T. 
 
 
-```bash
+```csharp
 public void MyGenericMethod<T>()
 {
     T defaultValue = default(T);
@@ -877,7 +877,7 @@ A maioria dos tipos de coleção possui uma versão genérica e uma não genéri
 
 As coleções não genéricas podem ser encontradas em System.Collections e coleções genéricas podem ser encontradas em System.Collections.Generic. Se você usar um tipo de valor como parâmetro de tipo para uma coleção genérica, precisará eliminar todos os cenários nos quais o boxe pode ocorrer. Por exemplo, se seu tipo de valor não implementar IEquatable <T>, seu objeto precisará de um box para chamar Object.Equals (Object) para verificar a igualdade. O mesmo vale para a interface IComparable <T>. Ao usar tipos de referência, você não terá esses problemas.
 
-```bash
+```csharp
 class Program
 {
     static void Main(string[] args)
@@ -917,7 +917,7 @@ O .NET fornece várias classes e interfaces genéricas. Isso existe no namespace
 | ```HashSet<T>``` |```List<T>``` | ```Stack<T>``` | ```IComparer<T>```  |  ```IEnumerator<T>``` |
 | ```LinkedList<T>``` |  ```Queue<T>```  |  ```ICollection<T>``` |  ```IEnumerable<T>``` | 	```ILIst<T>```  |
 
-```bash
+```csharp
 public class NodeList<T>
 {
     private List<T> nodes;
@@ -976,7 +976,7 @@ class Program
 
 A definição de tipos genéricos é feita através do uso de um parâmetro de tipo genérico entre colchetes angulares, <T>.T é apenas a representação padrão para tipos genéricos usada na maioria da documentação relativa aos genéricos. Você pode usar a letra de sua própria escolha. Um exemplo de uma classe genérica a seguir:
 
-```bash
+```csharp
 // We use <> to specify Parameter type 
 public class GFG<T>
 {
@@ -1036,7 +1036,7 @@ Embora uma classe seja demonstrada aqui chamada GFG<T>, você deve examinar o na
 
 Métodos genéricos também serão declarados com parâmetros de tipo. Isso significa que, como a assinatura da classe, a assinatura do método usará um espaço reservado para o tipo que será passado para o método. Da mesma maneira que as classes genéricas são seguras para o tipo e não exigem boxe/unboxing ou conversão explícita, os métodos genéricos também compartilham essa mesma característica. Um dos exemplos mais simples que existem no MSDN e em vários outros exemplos de documentação está usando um método de troca (Swap). A troca é uma função comumente usada em algoritmos de ordenação simples. Um exemplo de método de troca genérico a seguir:
 
-```bash
+```csharp
 // example of generic method with type parameters
 public static void Swap<T>(ref T valueOne, ref T valueTwo)
 {
@@ -1061,7 +1061,7 @@ for (int i = 0; i < arrInts.Length; i++)
 
 Na assinatura do método, você ainda usa modificadores de acesso e tipos de retorno. No exemplo acima, o método é público e o tipo de retorno é nulo. Em seguida, vem o nome do método Swap que, semelhante à classe genérica, usa colchetes angulares e um espaço reservado de tipo<T>. Os parâmetros usam a palavra-chave ref e o espaço reservado T significa que os argumentos serão do tipo T, com base no tipo usado no momento em que o método é chamado. Os argumentos podem ser tipos de valor ou tipos de referência. A palavra-chave ref indica que os argumentos estão sendo passados por referência. O método atua sobre os valores reais passados através da referência ao endereço da memória para os argumentos. A seguir, alguns exemplos de métodos que utilizam Multiparâmetros onde os argumentos são passados como valor e não referência:
 
-```bash
+```csharp
 public void MultipleGenericMethodArgs<T, U>(T first, U second)
 {
     Console.WriteLine("{0}: {1}", first, second);
@@ -1082,7 +1082,7 @@ Console.WriteLine(FromMultiple); //0
 
 O C# permite adicionar uma cláusula where simples. A cláusula where em uma definição genérica especifica restrições sobre os tipos que são usados como argumentos para parâmetros de tipo em um tipo genérico, método, delegado ou função local. As restrições podem especificar interfaces, classes básicas ou exigir que um tipo genérico seja um tipo de referência, valor ou não gerenciado. Eles declaram capacidades que o argumento do tipo deve ter. 
 
-```bash
+```csharp
 public void MyGenericMethod<T>(T parameter) { /*....*/ }
 public void MyGenericMethod2<T>(T parameter) where T : class { /*....*/ }
 ```
@@ -1104,7 +1104,7 @@ Na Tabela abaixo, você pode ver as diferentes restrições que pode usar. Eles 
 
 É possível aplicar restrições a vários parâmetros e várias restrições a um único parâmetro, conforme mostrado no exemplo a seguir:
 
-```bash
+```csharp
 class Base { }
 class Test<T, U>
 where U : struct
@@ -1114,7 +1114,7 @@ where T : Base, new()
 Várias restrições podem ser aplicadas ao mesmo parâmetro de tipo e as restrições em si podem ser tipos genéricos, da seguinte maneira:
 
 
-```bash
+```csharp
 classEmployeeList<T>where T : Employee, IEmployee, System.IComparable<T>, new()
 {
 // ...
@@ -1124,7 +1124,7 @@ classEmployeeList<T>where T : Employee, IEmployee, System.IComparable<T>, new()
 
 	As restrição podem ser aplicadas também em métodos genéricos:
 
-```bash
+```csharp
 public static void OpEqualsTest<T>(T s, T t) where T : class
 {
     System.Console.WriteLine(s == t);
@@ -1138,21 +1138,21 @@ OpEqualsTest<string>(s1, s2);
 
 	Abaixo, alguns exemplos de uso de restrições de classes genéricas:
 
-```bash
+```csharp
 public class NodeList<T>where T : struct
 ```
 <p align="center">
   <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Criar_usar_tipos/master/.github/restricaowhere.png" alt="Image" width="100%" />
 </p>
 
-```bash
+```csharp
 public class NodeList<T>where T : class
 ```
 <p align="center">
   <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Criar_usar_tipos/master/.github/restricaoint.png" alt="Image" width="100%" />
 </p>
  
-```bash
+```csharp
 public class Employee
 {
     public Employee() {}
@@ -1171,7 +1171,7 @@ public class NodeList<T>where T : new()
 
 
  
-```bash
+```csharp
 public class Base { }
 
 public class Employee : Base
@@ -1190,7 +1190,7 @@ public class NodeList<T>where T : Base
   <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Criar_usar_tipos/master/.github/restricaoBase.png" alt="Image" width="100%" />
 </p>
  
-```bash
+```csharp
 public interface IEmployee{}
 
 public class Employee : IEmployee
@@ -1209,7 +1209,7 @@ public class NodeList<T>where T : IEmployee
   <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Criar_usar_tipos/master/.github/restricaoIEmployee.png" alt="Image" width="100%" />
 </p>
 
-```bash
+```csharp
 public class Employee : IEmployee
 {
 public Employee() { }
@@ -1250,7 +1250,7 @@ Todos os tipos de valor e referência são derivados do tipo system.object. No .
 </p>
  
 Como todos os tipos no .NET são derivados de system.object, ele pode manipular valores de todos os tipos. Por exemplo, no seguinte snippet de código, o objeto armazenou os valores de string e int.
-```bash
+```csharp
 object name = "Ali";
 object age = 22;
 ```
@@ -1270,7 +1270,7 @@ Tipos anônimos são criados usando um novo operador com inicializador de objeto
 
 Sintaxe: var variableName = new {/ * inicializador de objetos * /};
 
-```bash
+```csharp
 var person = new { Name = "Ali", Age = 22 };
 Console.WriteLine("Name = {0}", person.Name);// Ali
 Console.WriteLine("Age = {0}", person.Age);// 22
@@ -1288,7 +1288,7 @@ Console.WriteLine("Age = {0}", person.Age);// 22
 
 O tipo dinâmico é usado para armazenar e manipular quaisquer dados cuja definição de tipos e erros de operação sejam determinados em tempo de execução. Ignora verificações em tempo de compilação. Portanto, é fácil acessar APIs COM e DOM com tipo dinâmico. É definido usando uma palavra-chave dinâmica.
 
-```bash
+```csharp
 dynamic price = 20;
 Console.WriteLine(price.GetType()); // System.Int32
 
@@ -1298,7 +1298,7 @@ Console.WriteLine(name.GetType()); // System.String
 
 Diferentemente do tipo implícito (palavra-chave var), o tipo dinâmico pode armazenar valores de tipos diferentes com a mesma variável dinâmica. Portanto, uma variável dinâmica pode alterar seu tipo em tempo de execução.
 
-```bash
+```csharp
 dynamic tipo_dinamico = "Ali";
 Console.WriteLine(tipo_dinamico.GetType()); // System.String
 
@@ -1317,7 +1317,7 @@ Console.WriteLine(tipo_dinamico.GetType()); // System.Double[]
 
 Normalmente, o tipo de valor não pode ser atribuído com valor nulo. Mas com o tipo Nullable, o tipo de valor pode ser atribuído com valor nulo. O tipo de valor pode se tornar anulável usando "?".
 
-```bash
+```csharp
 bool? isMarried = null;
 isMarried = true;
 ```
@@ -1325,14 +1325,14 @@ isMarried = true;
 
 Já o operador null-coalaescing “??” possibilita definir um valor padrão caso a variável seja nula, permitindo assim a atribuição de valor a uma variável de mesmo tipo não-anulável.
 
-```bash
+```csharp
 Nullable<int> idade = null;
 int Age = idade ?? 3;
 ```
 
 O HasValue retornará true se o objeto tiver sido atribuído a um valor; se não tiver sido atribuído nenhum valor ou tiver sido atribuído um valor nulo, ele retornará false.
 
-```bash
+```csharp
 if (i.HasValue) Console.WriteLine(i.Value); // or Console.WriteLine(i)
 else Console.WriteLine("Null");
 ```
@@ -1340,7 +1340,7 @@ else Console.WriteLine("Null");
 
 Nulo é considerado menor que qualquer valor. Portanto, os operadores de comparação não funcionarão com nulo. Considere o seguinte exemplo em que i não é menor que j, maior que j nem igual a j:
 
-```bash
+```csharp
 int? i = null;
 int j = 10;
 
@@ -1351,7 +1351,7 @@ else Console.WriteLine("Could not compare");
 A classe estática Nullable fornece um método de comparação para comparar tipos anuláveis. 
 
 
-```bash
+```csharp
 if (Nullable.Compare<int>(i, j) < 0) Console.WriteLine("i < j");
 elseif (Nullable.Compare<int>(i, j) > 0) Console.WriteLine("i > j");
 else Console.WriteLine("i = j");
@@ -1359,7 +1359,7 @@ else Console.WriteLine("i = j");
 
 
 Ele também possui um método GetUnderlyingType que retorna o argumento de tipo subjacente de tipos anuláveis.
-```bash
+```csharp
 public class Example
 {
     public int? MyMethod()
@@ -1393,7 +1393,7 @@ Diferentemente das classes normais, as classes estáticas não pode ser instanci
 
 Diferente da classe normal, a classe estática não contém um construtor de instância pública. Ele contém um construtor estático privado para inicializar membros estáticos. É chamado automaticamente antes da criação da primeira instância ou de qualquer membros estáticos são referenciados.
 
-```bash
+```csharp
 static class Helper
 {
     public static int age;
@@ -1434,7 +1434,7 @@ string.Concat (“Para encaixar ou não encaixar”, 42, verdadeiro);
 
 Se você colocar esse código no Visual Studio e passar o mouse sobre a função Concat, poderá veja que são necessários três argumentos, todos do tipo objeto. Você pode perceber que está lidando com uma string, um int e um valor booleano. Isto é onde o boxe entra. O exemplo abaixo mostra um boxing, coloca um int dentro de um objeto, e o recupera novamente.
 
-```bash
+```csharp
 int i = 42;
 object o = i;
 int x = (int)o;
@@ -1451,7 +1451,7 @@ Unboxing é uma conversão do tipo de objeto para o tipo de valor. Em Unboxing, 
 
 Unboxing também consome mais memória e mais tempo. Desde que, quando um tipo de objeto precisa ser descompactado, o valor do tipo de objeto armazenado no heap deve ser transferido para o novo tipo de valor armazenado na pilha. O tipo de objeto cujo valor foi recuperado estará agora disponível para coleta de lixo.
 
-```bash
+```csharp
 static void Main(string[] args)
 {
     object ob;
@@ -1491,7 +1491,7 @@ Se você executar uma operação unbox inválida, o tempo de execução lançar�
 
 A única outra coisa importante a saber é que, quando o boxe e o unboxing acontecem (como mostrado no exemplo, o unboxing é claro), você precisa converter explicitamente seu objeto de uma referência para um tipo de valor. O boxe, por outro lado, não é tão óbvio. Por exemplo, chamar GetType sempre coloca seu tipo de valor em caixa, porque GetType é definido apenas em um objeto e não pode ser substituído. O boxe também ocorre em outras situações. Uma coisa que pode surpreender é que um tipo de valor está em caixa quando você o usa como interface. Este trecho de caixa contém o valor 3 para que você possa usá-lo como uma interface.
 
-```bash
+```csharp
 IFormattable x = 3;
 ```
 
@@ -1510,7 +1510,7 @@ O compilador fornece garantias que alguns problemas não poderão ocorrer após 
 Porém, existem muitos casos em que uma variável de um tipo específico precisa armazenar dados de um tipo diferente. Casting e Converting são os processos fornecidos para alterar o tipo de dados. Existem dois tipos principais de conversões de tipo em C#:
 - **Implícito**: Essas conversões ocorrem automaticamente porque não há risco de perda de dados (do tipo maior para o menor). Por exemplo, uma variável maior do tipo long (8 bytes inteiros) pode armazenar qualquer valor que um int (4 bytes) possa armazenar
 
-```bash
+```csharp
 long z = 7;
 int x = 7;
 z = x;
@@ -1524,7 +1524,7 @@ x = z;
 
 Outra conversão implícita é a de um tipo de referência para um de seus tipos básicos. Por exemplo, cada tipo de referência pode ser armazenado dentro de um objeto porque, em última análise, cada tipo de referência herda de um objeto. Se um objeto implementa uma interface, ele também pode ser convertido implicitamente na interface. o exemplo abaixo mostra a conversão implícita de um objeto em um de seus tipos básicos.
 
-```bash
+```csharp
 HttpClient client = new HttpClient();
 object o = client;
 IDisposable dc = client;
@@ -1532,7 +1532,7 @@ IDisposable dc = client;
 
 - **Explícito**: Se a conversão não puder ser feita sem o risco de perda de informações, é necessária uma conversão explícita.
 
-```bash
+```csharp
 int x=7;
 double y=12.6;
 x = (int)y;
@@ -1540,7 +1540,7 @@ x = (int)y;
 
 **Operador “as”** é uma palavra-chave usada para explicitamente converter um tipo para outro. Se um tipo for convertido com êxito, ele retornará valor nesse tipo. Se um tipo não se converter adequadamente, ele retornará valor nulo.
 
-```bash
+```csharp
 public class  Person { }
 public class Employee : Person { }
 public class Manager : Person { }
@@ -1552,7 +1552,7 @@ Employee employe = person as Employee;
 
 As mesmas regras para converter dados em um tipo para outro tipo compatível também são válidas para Arrays. Até os operadores "is" e "as" funcionam para Arrays.
 
-```bash
+```csharp
 // Implicit cast to an array of Persons
 Employee[] employes = new Employee[10];
 Person[] persons = employes;
@@ -1587,7 +1587,7 @@ Cada um dos tipos de dados C# primitivos (int, bool, doubl, etc) possui um méto
 
 Você pode usar um bloco try-catch para proteger o programa dessas exceções, mas para tornar a verificação de valor ainda mais fácil, cada uma dessas classes também fornece um método TryParse. Este método tenta analisar uma string e retorna true se for bem-sucedido oufalse se falhar. Se for bem-sucedido, o método também salvará o valor analisado em uma variável de saída que você passa para o método.
 
-```bash
+```csharp
 int value = Convert.ToInt32(“42”);
 value = int.Parse(“42”);
 bool success = int.TryParse(“42”, out value);
@@ -1604,7 +1604,7 @@ A lista abaixo contém os tipos de dados mais comuns que fornecem os métodos Pa
 
 Geralmente, os métodos de análise funcionam razoavelmente bem se a entrada deles faz sentido. Por exemplo, a declaraçãoint.Parse ("645") retorna o valor 645 sem confusão. Mesmo o método Parse do tipo de dados DateTime pode fazer sentido com as entradas mais razoáveis. Por exemplo, no inglês dos EUA, as seguintes declarações são todas convertidas para 15h45 de 1º de abril de 2014.
 
-```bash
+```csharp
 DateTime.Parse("3:45 PM April 1, 2014").ToString()
 DateTime.Parse("1 apr 2014 15:45").ToString()
 DateTime.Parse("15:45 4/1/14").ToString()
@@ -1613,7 +1613,7 @@ DateTime.Parse("3:45pm 4.1.14").ToString()
 
 Por padrão, no entanto, os métodos de análise não tratam bem os valores da moeda. Por exemplo, o código a seguir lança uma FormatException (na localidade em inglês dos EUA): 
 
-```bash
+```csharp
 valor decimal = decimal.Parse ("$123.456,78");
 ```
 
@@ -1621,13 +1621,13 @@ A razão pela qual esse código falha é que, por padrão, o método decimal.Par
 
 Se você fornecer quaisquer valores NumberStyles, quaisquer valores padrão serão removidos. Por exemplo, por padrão decimal.Parse permite milhares e separadores decimais. Se você passar o valor NumberStyles.AllowCurrencySymbol para o método, ele não permitirá mais milhares e separadores decimais. Para permitir todos os três, você precisa passar o método para todos os três valores, como no código a seguir:
 
-```bash
+```csharp
 decimal amount = decimal.Parse("$123,456.78", NumberStyles.AllowCurrencySymbol | NumberStyles.AllowThousands | NumberStyles.AllowDecimalPoint);
 ```
 
 Como alternativa, você pode transmitir ao método o estilo composto Currency, conforme mostrado no código a seguir:
 
-```bash
+```csharp
 decimal amount = decimal.Parse("$123,456.78", NumberStyles.AllowCurrencySymbol);
 ```
 
@@ -1652,7 +1652,7 @@ Básicamente não só no char como em int, float entre outros, temos os tipos si
   <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Criar_usar_tipos/master/.github/tabminmax.png" alt="Image" width="100%" />
 </p>
  
-```bash
+```csharp
 long z = 7;       
 int x = 7;
 double y = 12.6;
@@ -1671,7 +1671,7 @@ xx = Convert.ToInt32(yy);
 O C# permite que os usuários forneçam a definição de conversão para seu tipo personalizado. Sua definição é semelhante à definição de sobrecarga do operador. A conversão definida pelo usuário é de dois tipos:
 - **Implícita**: A conversão implícita ocorre automaticamente, um método estático especial é definido com uma palavra-chave implícita e de operador dentro da definição de tipo.
 
-```bash
+```csharp
 class Byte
 {
     public int
@@ -1696,7 +1696,7 @@ Onde:
 - **Explícita**: Casting é necessário para converter um tipo em outro, um método estático especial é definido com uma palavra-chave explícita e operator dentro da definição de tipo. Pode haver perda de dados na conversão explícita.
 
 
-```bash
+```csharp
 class Person
 {
     public int Age { get; set; }
@@ -1722,7 +1722,7 @@ Onde:
 Suponha que você esteja trabalhando em uma classe Money que encapsule todos os tipos de algoritmos de arredondamento para trabalhar com moedas diferentes. 
 
 
-```bash
+```csharp
 class Money
 {
     public Money(decimal amount)
@@ -1756,7 +1756,7 @@ Adicionar esses tipos de conversão pode realmente melhorar a usabilidade do seu
 A classe System.BitConverter fornece métodos para converter valores de e para matrizes de bytes. O método GetBytes retorna uma matriz de bytes que representa o valor que você passa para ele. Por exemplo, se você passar um int (que ocupa 4 bytes de memória) no método, ele retornará uma matriz de 4 bytes que representa o valor.A classe System.BitConverter também fornece métodos como ToInt32 e ToSingle para converter byte os valores armazenados nas matrizes retornam a tipos de dados específicos. Por exemplo, suponha que uma função API retorne dois valores de 16 bits compactados nas metades esquerda e direita de um número inteiro de 32 bits. Um inteiro assinado de 16 bits, que pode conter um valor entre -32.768 e 32.767. Você pode usar o seguinte código para descompactar os dois valores:
 
 
-```bash
+```csharp
 int packedValue;
 
 // The API function call sets packedValue here....
@@ -1822,7 +1822,7 @@ Para usar P/invoke para acessar um recurso não gerenciado, como uma chamada de 
 O programa aplica o atributo a uma declaração de método externo estático. A declaração inclui quaisquer parâmetros que o método requeira e define o tipo de retorno do método. Essa declaração deve estar dentro de uma classe como a classe que contém o código que usa o método.Por exemplo, o seguinte fragmento de código mostra onde a instrução using e o atributo DllImport são colocados no programa. 
 
 
-```bash
+```csharp
 using System;
 using System.Runtime.InteropServices;
 
@@ -1862,7 +1862,7 @@ O primeiro parâmetro é o caminho do arquivo que você deseja converter para um
 
 Geralmente, o tipo de instrução DllImport mostrado anteriormente é bom o suficiente para fazer o trabalho. Se precisar de mais controle sobre como os valores são convertidos entre código gerenciado e não gerenciado, você pode adicionar o atributo MarshalAs aos parâmetros do método ou valor de retorno. O código a seguir mostra uma nova versão da instrução DllImport para o método GetShortPathName que usa os atributos MarshalAs:
 
-```bash
+```csharp
 [DllImport("kernel32.dll", CharSet = CharSet.Auto, SetLastError = true)]
 staticexternuint GetShortPathName([MarshalAs(UnmanagedType.LPTStr)] string lpszLongPath,
     [MarshalAs(UnmanagedType.LPTStr)] StringBuilder lpszShortPath, uint cchBuffer);
@@ -1870,7 +1870,7 @@ staticexternuint GetShortPathName([MarshalAs(UnmanagedType.LPTStr)] string lpszL
 
 O primeiro atributo MarshalAs indica que o primeiro e segundo parâmetro é um tipo de dados LPTStr no código não gerenciado e deve ser tratado como uma string e StringBuilder, respectivamente, no código gerenciado.Claro, se você usar esta declaração, precisará alterar o código para usar um StringBuilder para um buffer em vez de uma matriz de caracteres.
 
-```bash
+```csharp
 var shortName = new StringBuilder();
 long length = GetShortPathName(longName, shortName, 1024);
 Console.WriteLine(shortName); // C:\Users\RICARDO\DOCUME~1
@@ -1904,7 +1904,7 @@ PM> Install-Package Microsoft.Office.Interop.Excel
 O código abaixo mostra como a palavra-chave dinâmica permite exportar alguns dados para o Excel.
 
 
-```bash
+```csharp
 
 class Program
 {
@@ -1946,7 +1946,7 @@ Neste exemplo, o tipo de planilha é dinâmico. As instruções que usam a vari�
 
 Para um exemplo mais específico de C#, considere o código a seguir, demonstrado pelo programa de exemplo CloneArray:
 
-```bash
+```csharp
 
 // Make an array of numbers.
 int[] array1 = { 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 };
@@ -1976,7 +1976,7 @@ A próxima instrução lança corretamente o objeto em um int[] para que ele fun
 O .NET Framework oferece duas classes especiais ao trabalhar com tipos dinâmicos: 
 1.	**DynamicObject**: é o mais flexível. Ao herdar do DynamicObject, você pode substituir membros que permitem substituir operações como obter ou definir um membro, chamar um método ou realizar conversões. Usando DynamicObject, você pode criar objetos verdadeiramente dinâmicos e ter controle total sobre como eles operam em tempo de execução. 
 
-```bash
+```csharp
 public class SampleObject : DynamicObject
 {
 public override bool TryGetMember(GetMemberBinder binder, outobject result)
@@ -1992,7 +1992,7 @@ Console.WriteLine(obj.SomeProperty); // Displays ‘SomeProperty’
 
 2.	**ExpandoObject**: é uma implementação selada que permite obter e definir propriedades em um tipo. No ASP.NET Model-View-Controller (MVC), por exemplo, existe um ViewBag que pode ser usado para passar dados do Controller para o View. ViewBag é um ExpandoObject. Em vez de criar uma nova propriedade de tipo estaticamente para cada elemento de dados que você deseja transmitir, você pode usar o ViewBag, como mostra abaixo.
 
-```bash
+```csharp
 public ActionResult Index()
 {
     ViewBag.MyDynamicValue = “This property is not statically typed”;
@@ -2039,7 +2039,7 @@ Os campos vêm em dois tipos básicos, instância e estática, e uma classe pode
 |Campo| 	- Campo é uma variável privada que só pode ser acessada por código dentro do objeto, só está disponível de dentro do objeto | 
 |Propriedade  | - Se parecem com membros de dados públicos (public data members), mas, são métodos especiais chamados accessors <br> - Uma propriedade é usada para fornecer acesso público, capacidade de ler e gravar dados, ao campo privado <br> - Especificamente, eles fornecem encapsulamento para os campos. Ele cria uma caixa de areia sobre os campos, o que a protege de salvar dados falsos. |  
 
-```bash
+```csharp
 public class  Person
 {
     //CAMPO: PRIVATE
@@ -2080,7 +2080,7 @@ Em C#, os dados são armazenados em uma única variável ou em uma matriz. Para 
 
 As propriedades são de dois tipos:
 1.	**Propriedade Full**: nesta propriedade, declaramos campos particulares e os encapsulamos dentro da definição de uma propriedade.
-```bash
+```csharp
 class Student_Full
 {
     private int age;
@@ -2109,7 +2109,7 @@ Os indexadores são usados para encapsular o valor de uma matriz. Ele se comport
 2.	Usar o valor do índice errado em uma matriz;
 3.	Alterar a referência de uma matriz do mundo exterior.
 
-```bash
+```csharp
 class Temperature
 {
     //declare private array of float type.
@@ -2221,7 +2221,7 @@ Public
 
 Membros definidos com especificadores de acesso public podem ser acessados dentro e fora da classe. Os dados públicos também podem ser acessíveis de fora do projeto.
 
-```bash
+```csharp
 class Access_Publico
 {
     public void Method()
@@ -2238,7 +2238,7 @@ publico.Method(); // Método Público
 Membros definidos com especificadores de acesso privado são acessíveis apenas dentro da classe e não podem ser acessados de fora da classe. Use métodos públicos para acessar um membro privado no mundo exterior.
 
 
-```bash
+```csharp
 class Access_Privado
 {
     private int age = 10;
@@ -2262,7 +2262,7 @@ Console.WriteLine("Private age = {0}", age); // Private age = 10
 
 Membros definidos com especificadores de acesso protegido podem ser acessados dentro da classe e também dentro de suas classes filho. Eles não podem ser acessíveis fora da classe. Base é uma palavra-chave usada para acessar membros definidos como especificadores de acesso público/protegido em umparent/classe base.
 
-```bash
+```csharp
 class Parent
 {
     protected int age;
@@ -2285,7 +2285,7 @@ filho.Display(); // Protect Age is = 0
 
 Dentro da montagem do projeto, os membros definidos com especificadores de acesso interno podem ser acessados dentro e fora da classe. Mas eles não são acessíveis a nenhuma classe definida fora da montagem do projeto.Em C#, as classes por padrão são internas, o que significa que nenhum assembly externo pode acessar as classes padrão, eles só poderão ser acessíveis a outros assemblies se as classes estiverem marcadas com especificadores de acesso público.
 
-```bash
+```csharp
 class Access_Interno
 {
     internal int age = 20;
@@ -2300,7 +2300,7 @@ Console.WriteLine("Internal age = {0}", age_int); // Internal age = 20
 
 Protegido interno é uma união de comportamento interno e protegido de especificadores de acesso, que diz que, dentro da montagem do projeto, os membros definidos com especificadores de acesso protegido interno podem ser acessados como bem como fora da classe e também para as classes filho. Mas eles não são acessíveis a qualquer classe definida fora do escopo de montagem do projeto.Membros protegidos internos não são acessíveis apenas às classes filho, mas também são acessíveis a outras classes da montagem do mesmo projeto.
 
-```bash
+```csharp
 class Person
 {
     internal protected int idade = 30;
@@ -2422,7 +2422,7 @@ Em C#, o polimorfismo estático pode ser implementado de duas maneiras:
 Os métodos são definidos pelo modificador, tipo de retorno, nome e número e tipo de argumentos. Mas um método também tem uma assinatura. A assinatura é o que identifica exclusivamente o método de qualquer outro método com o mesmo nome e consiste no nome do método mais o tipo de dados e tipo dos parâmetros no método. Podemos 'sobrecarregar' métodos com base em suas assinaturas exclusivas. Em C#, podemos sobrecarregar um método de duas maneiras:
 1.	**Por tipos de parâmetros**: sobrecarregado definindo diferentes tipos de parâmetros para cada método que compartilham o mesmo nome do método.
 
-```bash
+```csharp
 class Calculator
 {
     public void Add(int a, int b)
@@ -2445,7 +2445,7 @@ cal.Add("C", "Sharp"); // Sum of strings = CSharp
 
 2.	**Pelo comprimento dos parâmetros**:sobrecarregado definindo um comprimento de parâmetro diferente para cada método que compartilha o mesmo nome do método.
 
-```bash
+```csharp
 
 class Person
 {
@@ -2494,7 +2494,7 @@ Outro uso comum de métodos sobrecarregados está nos construtores de classes co
 Em C#, podemos sobrecarregar a definição de um operador para tipos personalizados (classe, estrutura). Para sobrecarregar a definição de um operador, definimos métodos especiais dentro de um tipo personalizado. Esses métodos ajudam o compilador a distinguir entre diferentes significados de um operador que produz resultados diferentes para um tipo diferente. Geralmente, em C#, podemos sobrecarregar três tipos de operadores:
 1.	Operadores Unários: opera em um único operando (+, -, !, ++, -, true, false). Esses são operadores unários que podem ser sobrecarregados em C#.
 
-```bash
+```csharp
 class Distance_Unitary
 {
     public int meter { get; set; }
@@ -2516,7 +2516,7 @@ distance++ é chamado método operator ++; passou seu próprio objeto para o par
 
 2.	**Operadores binários**: opera em dois operandos (+, -, *, /, %, &, |, ^, <<, >>). Esses são operadores binários que podem ser sobrecarregados em C#
 
-```bash
+```csharp
 class Student_Binary
 {
     public int Marks { get; set; }
@@ -2540,7 +2540,7 @@ Estudante s3 = s1 + s2; quando é chamado, o operador + método será executado,
 
 3.	**Operadores de comparação**: opera em dois operandos e retorna o valor booleano quando compara o valor do operando do lado esquerdo com o valor do operando do lado direito (==, !=, <, >, <=, >=). Esses são operadores de comparação que podem ser sobrecarregados em C#.
 
-```bash
+```csharp
 class Distance_Compare
 {
     public int meter { get; set; }
@@ -2577,7 +2577,7 @@ Classes abstratas não podem ser instanciadas. É usado como classe base, onde f
 
 Ao contrário do método virtual, o método abstrato não tem sua definição de método. Assim, sua classe derivada deve implementar a definição de método abstrato, caso contrário, o erro de tempo de compilação será gerado. Os métodos abstratos sempre declaram dentro de uma classe abstrata.
 
-```bash
+```csharp
 abstract class Vehicle_Abs
 {
     public abstract void Run();
@@ -2611,7 +2611,7 @@ Virtual é uma palavra-chave usada com método na classe base para definir um m�
 - Definir nova implementação não virtual desses membros que ocultam as implementações da classe base
 Portanto, ao chamar o nome do método, o tempo de execução determinará qual método chamar.Os métodos e propriedades virtuais permitem que classes derivadas estendam uma classe base sem a necessidade de usar a implementação da classe base de um método. Uma interface fornece uma outra maneira de definir um método ou conjunto de métodos cuja implementação é deixada para classes derivadas.
 
-```bash
+```csharp
 public class BaseClass
 {
     public int WorkField;
@@ -2672,7 +2672,7 @@ Os campos não podem ser virtuais, apenas os métodos, propriedades, eventos e i
  
 Quando uma classe derivada substitui um membro virtual, esse membro é chamado, mesmo quando uma instância dessa classe está sendo acessada como uma instância da classe base. O código a seguir mostra um exemplo:
 
-```bash
+```csharp
 BaseClass dc = new DerivedClass();
 dc.DoWork();
 // Calls the new method DerivedClass.
@@ -2693,7 +2693,7 @@ Mas observe aqui que, como não foi utilizado o operador new, o campo WorkField 
 Se você quiser que o seu membro derivado tenha o mesmo nome de um membro de uma classe base, mas não quiser que ele participe da invocação virtual, será possível usar a palavra-chave new. A palavra-chave new é colocada antes do tipo de retorno de um membro de classe que está sendo substituído. O código a seguir mostra um exemplo:
 
 
-```bash
+```csharp
 public class BaseClass
 {
     public int WorkField;
@@ -2758,7 +2758,7 @@ ndc_four.DoWork();
 Os membros virtuais permanecem virtuais por tempo indeterminado, independentemente de quantas classes foram declaradas entre o membro virtual e a classe que originalmente o declarou. Se a classe BaseClass declara um membro virtual, a classe DerivedClass deriva de BaseClass e a classe ThirdClass eFourthclass Deriva de DerivedClass, a classe ThirdClass/FourthClass herda o membro virtual e tem a opção de substituí-lo, independentemente de a classe DerivedClass ter declarado uma substituição para esse membro. O código a seguir mostra um exemplo, de como a herança multi-níveis pode ficar confusa e com resultados imprevisíveis se nãp possuírem um controle de heranças:
 
 
-```bash
+```csharp
 BaseClass multi_bc = new BaseClass();
 multi_bc.DoWork();
 // Calls the new method BaseClass.
@@ -2799,7 +2799,7 @@ Além das explicações mencionadas referentes às classes sealed, devemos consi
 Uma classe derivada pode interromper a herança virtual, declarando uma substituição como sealed. Isso exige a colocação da palavra-chave sealed antes da palavra-chave override na declaração de membro de classe. O código a seguir mostra um exemplo:
 
 
-```bash
+```csharp
 public class SealedThirdClass : DerivedClass
 {
     public sealed override void DoWork()
@@ -2829,7 +2829,7 @@ No exemplo anterior, o método DoWork não será mais virtual para qualquer clas
 Se invés do método o selead estiver na classe como abaixo, não será possível nem herdar da classe.
 
 
-```bash
+```csharp
 public sealed class SealedThirdClass : DerivedClass
 ```
 <p align="center">
@@ -2839,7 +2839,7 @@ public sealed class SealedThirdClass : DerivedClass
 
 Métodos lacrados podem ser substituídos por classes derivadas usando a palavra-chave new, como mostra o exemplo a seguir:
 
-```bash
+```csharp
 public class DerivaSeal_FourthClass : SealedThirdClass
 {
     public new void DoWork()
@@ -2858,7 +2858,7 @@ Neste caso, se DoWork é chamado em DerivaSeal_FourthClass usando uma variável 
 
 A classe derivada que substituiu um método ou propriedade ainda pode acessar o método ou propriedade na classe base usando a palavra-chave base. O código a seguir mostra um exemplo:
 
-```bash
+```csharp
 public class BaseClass
 {
     public int WorkField;
@@ -2919,7 +2919,7 @@ No .NET 4.0, foi adicionado um novo recurso chamado métodos de extensão. Os m�
 
 Lembre-se de que a diferença entre um método estático regular e um método de extensão é a palavra-chave especial this para o primeiro argumento. Abaixo um exemplo de método estático regular:
 
-```bash
+```csharp
 static class Helper
 {
     public static int age;
@@ -2944,7 +2944,7 @@ Console.WriteLine(Helper.isLessThan_Extension(16)); //True
 
 Agora, um método de extensão em classe não estática utilizando o parâmetro this:
 
-```bash
+```csharp
 public class  Product
 {
     public decimal Price { get; set; }
@@ -2992,7 +2992,7 @@ As interfaces são úteis ao usar o encapsulamento. Mais abaixo, na implementaç
 
 Como exemplo de implementação explícita da interface, consulte o Entity Framework (um mapeador de objeto-relacional que faz parte do .NET Framework). Ao trabalhar com o Entity Framework, você trabalha com uma classe DbContext, que é um invólucro do ObjectContext e expõe uma interface mais fácil de usar. O DbContext implementa a seguinte interface:
 
-```bash
+```csharp
 public interface IObjectContextAdapter
 {
     objectContext ObjectContext { get; }
@@ -3001,20 +3001,20 @@ public interface IObjectContextAdapter
 
 Embora a interface mostre uma propriedade ObjectContext, o código a seguir não será compilado:
 
-```bash
+```csharp
 DbContext ctx = …; // create a new context
 var context = ctx.ObjectContext;
 ```
 
 O seguinte será compilado:
 
-```bash
+```csharp
 var adaptedContext = ((IObjectContextAdapter)ctx).ObjectContext;
 ```
 
 É possível porque o DbContext implementa a interface IobjectContextAdapterexplicitamente. A implementação explícita da interface significa que um elemento do tipo de interface pode ser acessado apenas ao usar a interface diretamente. Você pode criar uma implementação explícita da interface adicionando o nome da interface e um ponto à implementação.
 
-```bash
+```csharp
 interface IInterfaceA
 {
     void MyMethod();
@@ -3030,7 +3030,7 @@ A classe Implementation implementa a interface IInterfaceA explicitamente. Quand
 
 Há outra situação em que a implementação explícita da interface é necessária: quando uma classe implementa duas interfaces que contêm assinaturas de método duplicadas, mas deseja uma implementação diferente para ambas. Ao implementar implicitamente essas duas interfaces, apenas um método existe na implementação. Com a implementação explícita da interface, ambas as interfaces têm sua própria implementação. O código abaixo mostra como implementar uma interface explicitamente.
 
-```bash
+```csharp
 class Program
 {
     static void Main(string[] args)
