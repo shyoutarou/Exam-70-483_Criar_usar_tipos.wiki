@@ -110,7 +110,7 @@ Quando um construtor usa a palavra-chave base para chamar um construtor da class
 Child pctor = new Child("Daryl", null);
 ```
 <p align="center">
-  <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Criar_usar_tipos/master/.github/PublicPatiente.png" alt="Image" width="100%" />
+  <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Criar_usar_tipos/master/.github/PublicPatiente.png" alt="Image" width="500px" />
 </p>
  
 Agora imagine uma situação onde tivéssemos muitos campos dentro de uma classe e precisássemos criar vários construtores que setassem determinados campos, como no exemplo abaixo:
@@ -263,12 +263,12 @@ interface IControls_2
 
 ```
 <p align="center">
-  <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Criar_usar_tipos/master/.github/Machine3.png" alt="Image" width="100%" />
+  <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Criar_usar_tipos/master/.github/Machine3.png" alt="Image" width="400px" />
 </p>
 
 Neste ponto, o Visual Studio sabe que você não implementou a interface. Clique com o botão direito do mouse na declaração da interface para exibir um menu de contexto. 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Criar_usar_tipos/master/.github/Machine3_intern.png" alt="Image" width="100%" />
+  <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Criar_usar_tipos/master/.github/Machine3_intern.png" alt="Image" width="400px" />
 </p>
 
 Abra o item Implementar interface e selecione Implementar interface ou Implementar explicitamente para fazer o Visual Studio inserir stubs de código que satisfaçam a interface.O código a seguir mostra o resultado produzido por esta ferramenta se você escolher o item Implementar explicitamente a interface:
@@ -1243,7 +1243,7 @@ Se você possui o Visual Studio Community (ou uma versão paga do Visual Studio)
 
 Verifique se o Test Explorer está visível (vá para Teste> Windows> Test Explorer). 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Criar_usar_tipos/master/.github/TestExplorer.png" alt="Image" width="100%" />
+  <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Criar_usar_tipos/master/.github/TestExplorer.png" alt="Image" width="500px" />
 </p>
   
 
@@ -2147,7 +2147,7 @@ Age = 21
 
 Por padrão, a reflexão é usada para obter todos os membros públicos, mas com alguns ajustes de código também pode ser útil encontrar membros particulares de um tipo. Para obter o membro privado, especificamos a enumeração BindingFlags.NonPublic no parâmetro dos métodos Type.GetFields() e Type.GetMethods(), etc.
 
-GetProperties() é usado para retornar informações de propriedade usando as enumerações BindingFlags; esse método pode retornar o tipo especificado de propriedades. Essas enumerações indicam que uma propriedade deve ser não pública e não estática, etc. Ao passar bandeiras de encadernação, use o pipe de barra vertical '|' para adicionar mais de um BindingFlag no método GetProperties().
+GetProperties() é usado para retornar informações de propriedade usando as enumerações BindingFlags; esse método pode retornar o tipo especificado de propriedades. Essas enumerações indicam que uma propriedade deve ser não pública e não estática, etc. Ao passar bandeiras de encadernação, use o pipe de barra vertical ```|``` para adicionar mais de um BindingFlag no método GetProperties().
 
 Ao chamar GetFields, você usa a enumeração BindingFlags e pode especificar mais de um valor usando o operador bit a bit.Para obter os membros estáticos públicos de um tipoutilize BindingFlags.Public e BindingFlags.Static juntos.
 
@@ -2385,7 +2385,7 @@ O importante é entender que um finalizador aumenta a vida útil de um objeto. C
 4.	O thread do Finalizador é executado e identifica objetos na fila e executa seus métodos de finalização. Após a finalização, o objeto fica órfão. Na próxima vez que o GC ocorrer, o objeto será excluído
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Criar_usar_tipos/master/.github/Finalizadores.png" alt="Image" width="100%" />
+  <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Criar_usar_tipos/master/.github/Finalizador.png" alt="Image" width="100%" />
 </p>
  
 Os finalizadores devem ser usados somente quando necessário, pois:
@@ -2700,7 +2700,7 @@ Console.WriteLine(ctor2); //Hell
 
 Por exemplo, o código a seguir exibe os números de 1 a 10 em linhas separadas, com cada linha recuada mais quatro espaços que o anterior:
 <p align="center">
-  <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Criar_usar_tipos/master/.github/Sequencia.png" alt="Image" width="100%" />
+  <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Criar_usar_tipos/master/.github/Sequencia.png" alt="Image" width="400px" />
 </p>
 
 ```csharp
