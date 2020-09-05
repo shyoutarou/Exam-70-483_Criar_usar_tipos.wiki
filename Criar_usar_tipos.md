@@ -119,7 +119,7 @@ Um arquivo Visual CertExam exame podem ser criados e modificados usando um aplic
 
 PS: Neste [examcollection](http://www.examcollection.com/70-536.html) tem mais exames no formato vce pra testar os conhecimentos pra prova.
 <p align="center">
-  <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Criar_usar_tipos/master/.github/RefBooks.png" alt="Image" width="100%" />
+  <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Criar_usar_tipos/master/.github/RefBook.png" alt="Image" width="100%" />
 </p>
 
 
@@ -242,13 +242,25 @@ Ele fornece os recursos que são mais importantes para os programadores, como pr
 | Version | .NET Framework | Visual Studio | Important Features |
 |:----------|------|---------------------|---------------------|
 |C# 1.0| .NET Framework 1.0/1.1 | Visual Studio .NET 2002 | - Basic features   |
-| C# 2.0 | .NET Framework 2.0  |  Visual Studio 2005 | - Generics <br>  - Partial types <br>  - Anonymous methods <br> - Iterators <br> - Nullable types <br> - Private setters (properties) <br> - Method group conversions (delegates)  <br> - Covariance and Contra-variance  <br>  - Static classes  |
-|C# 3.0  |  .NET Framework 3.0\3.5 |  Visual Studio 2008 | - Implicitly typed local variables <br> - Object and collection initializers <br> - Auto-Implemented properties <br> - Anonymous types <br>- Extension methods <br> - Query expressions   <br> - Lambda expressions <br> - Expression trees <br> - Partial Methods  |
+| C# 2.0 | .NET Framework 2.0  |  Visual Studio 2005 | - Generics <br>  - Partial types <br>  - Anonymous methods <br> - Iterators, a.k.a yield statement <br> - Nullable types <br> - Private Getter/setter (properties) <br> - Method group conversions (delegates)  <br> - Covariance and Contra-variance  <br>  - Static classes <br>  - Delegate inference <br>  - Type and namespace aliases  |
+|C# 3.0  |  .NET Framework 3.0\3.5 |  Visual Studio 2008 | - Implicitly typed local variables <br> - Object and collection initializers <br> - Auto-Implemented properties <br> - Anonymous types <br>- Extension methods <br> - Query expressions, a.k.a LINQ    <br> - Lambda expressions <br> - Expression trees <br> - Partial Methods <br> - Lock statement  |
 |C# 4.0| .NET Framework 4.0 | Visual Studio 2010 | - Dynamic binding (late binding) <br> - Named and optional arguments  <br> - Generic co- and contravariance <br> - Embedded interop types  |
 |C# 5.0| .NET Framework 4.5 | Visual Studio 2012/2013 | - Async features <br>  - Caller information |
-|C# 6.0| .NET Framework 4.6 | Visual Studio 2013/2015 | - Expression Bodied Methods  <br>  - Auto-property initializer <br> - nameof Expression  <br> - Primary constructor  <br> - Await in catch block  <br> - Exception Filter  <br> - String Interpolation |
-|C# 7.0| .NET Core 2.0 | Visual Studio 2017 | - out variables <br> - Tuples   <br>  - Discards  <br>   <br> - Pattern Matching  <br> - Local functions  <br>  - Generalized async return types <br> - Numeric literal syntax improvements |
-|C# 8.0| .NET Core 3.0 | Visual Studio 2019 | - Readonly members <br> - Default interface methods  <br> - Using declarations <br> - Static local functions  <br>  - Disposable ref structs  <br> - Nullable reference types <br> - Asynchronous streams  <br> - Indices and ranges <br> - Null-coalescing assignment  <br> - Unmanaged constructed types <br>  - Stackalloc in nested expressions <br> - Enhancement of interpolated verbatim strings|
+|C# 6.0| .NET Framework 4.6 | Visual Studio 2013/2015 | - Expression Bodied Methods  <br>  - Auto-property initializer <br> - nameof Expression  <br> - Primary constructor  <br> - Await in catch block  <br> - Exception Filter  <br> - String Interpolation   <br> - Compiler-as-a-service (Roslyn)  <br> - Null propagator   <br> - Dictionary initializer |
+|C# 7.0| .NET Core 2.0 <br>  .NET Framework 4.7 <br>  .NET Standard 1.x | Visual Studio 2017 | - out variables <br> - Tuples   <br>  - Discards  <br>   <br> - Pattern Matching  <br> - Local functions  <br>  - Generalized async return types <br> - Numeric literal syntax improvements  <br> - Deconstruction   <br> - Binary Literals  <br> - Ref returns and locals  <br> - Throw expressions |
+|C# 7.1| .NET Core 2.0 <br>  .NET Framework 4.7.1 <br>  .NET Standard 1.x | Visual Studio 2017 version 15.3 | - Async main <br>  - Default expressions <br> - Reference assemblies   <br>  - Inferred tuple element names  <br> - Pattern-matching with generics  |
+|C# 7.2| .NET Core 2.0 <br>  .NET Framework 4.7.2 <br>  .NET Standard 1.x | Visual Studio 2017 version 15.5 | - Span and ref-like types <br> - In parameters and readonly references   <br>  - Ref conditional  <br> - Non-trailing named arguments  <br> - Private protected accessibility  <br>  - Digit separator after base specifier |
+|C# 7.3| .NET Core 2.0 <br>  .NET Framework all <br>  .NET Standard 2.0 | Visual Studio 2017 version 15.7 | - System.Enum, System.Delegate and unmanaged constraints <br> - Ref local re-assignment   <br>  - Stackalloc initializers  <br> - Indexing movable fixed buffers  <br> - Custom fixed statement  <br>  - Expression variables in initializers and queries <br> - Tuple comparison  <br> - Attributes on backing fields   |
+|C# 8.0| .NET Core 3.0 <br>  .NET Framework 4.8 | Visual Studio 2019 | - Readonly members <br> - Default interface methods  <br> - Using declarations <br> - Static local functions  <br>  - Disposable ref structs  <br> - Nullable reference types <br> - Asynchronous streams  <br> - Indices and ranges <br> - Null-coalescing assignment  <br> - Unmanaged constructed types <br>  - Stackalloc in nested expressions <br> - Enhancement of interpolated verbatim strings |
+|C# 9.0| .NET 5 | Visual Studio 2019 em 09/04/2020 | - Records <br> - Init only setters  <br> - Top-level statements <br> - Pattern matching enhancements  <br>  - Native sized integers  <br> - Function pointers <br> - Suppress emitting localsinit flag  <br> - Target-typed new expressions <br> - static anonymous functions  <br> - Target-typed conditional expressions <br>  - Covariant return types <br> - Lambda discard parameters <br> - Attributes on local functions <br> - Module initializers <br> - New features for partial methods |
+
+Abra o Prompt de Comando do Desenvolvedor para Visual Studio e execute o seguinte comando para ver a lista de versões de idioma disponíveis em sua máquina.
+```csharp
+csc -langversion:?
+```
+ <p align="center">
+  <img src="https://raw.githubusercontent.com/shyoutarou/Exam-70-483_Criar_usar_tipos/master/.github/langversion.png" alt="Image" width="100%" />
+</p>
 
 ### C# foi projetado com base em sete pontos básicos
 
