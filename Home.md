@@ -3,6 +3,7 @@ Welcome to the Exam-70-483_Criar_usar_tipos wiki!
 Resumo do treinamento para o exame.
 
 1. [Criar_usar_tipos](https://github.com/shyoutarou/Exam-70-483_Criar_usar_tipos/wiki/Criar_usar_tipos)
+1.2 [Criar_usar_tipos 2](https://github.com/shyoutarou/Exam-70-483_Criar_usar_tipos/wiki/Criar_usar_tipos_part2)
      - [GitHub Page](https://shyoutarou.github.io/Exam-70-483_Criar_usar_tipos/)
 2. [Gerenciar_fluxo](https://github.com/shyoutarou/Exam-70-483_Gerenciar_fluxo/wiki/Gerenciar_fluxo)
      - [GitHub Page](https://shyoutarou.github.io/Exam-70-483_Gerenciar_fluxo/)
